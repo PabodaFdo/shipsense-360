@@ -1,0 +1,68 @@
+﻿check,status,affected_count,unit,detail
+orders_core: schema,PASS,0,schemas,
+orders_core: data types,PASS,0,columns,
+order_items_core: schema,PASS,0,schemas,
+order_items_core: data types,PASS,0,columns,
+Empty core datasets,PASS,0,datasets,
+Missing order values,PASS,0,values,
+Missing item values,PASS,0,values,
+Duplicate order IDs,PASS,0,orders,
+Duplicate item IDs,PASS,0,items,
+Orphan order items,PASS,0,items,
+Orders without items,PASS,0,orders,
+Source-to-core item count mismatch,PASS,0,items,
+Negative actual shipping days,PASS,0,orders,
+Negative scheduled shipping days,PASS,0,orders,
+Shipping before order placement,PASS,0,orders,
+Calendar-day duration mismatch,PASS,0,orders,
+Shipping difference mismatch,PASS,0,orders,
+Unrecognized fulfilment outcome,PASS,0,orders,
+Invalid late-risk labels,PASS,0,orders,
+Cancellation flag mismatch,PASS,0,orders,
+Source late-risk mismatch,PASS,0,orders,
+Fulfilment duration inconsistency,PASS,0,orders,
+Shipping mode schedule mismatch,PASS,0,orders,
+Elapsed-day differences,INFO,3571,orders,"Actual shipping duration uses calendar days, not elapsed 24-hour periods."
+Hierarchy: product_id -> product_name,PASS,0,identifiers,
+Hierarchy: product_id -> category_id,PASS,0,identifiers,
+Hierarchy: product_id -> department_id,PASS,0,identifiers,
+Hierarchy: category_id -> category_name,PASS,0,identifiers,
+Hierarchy: category_id -> department_id,PASS,0,identifiers,
+Hierarchy: department_id -> department_name,PASS,0,identifiers,
+Non-finite financial values,PASS,0,values,
+Non-positive item quantity,PASS,0,items,
+Sales = quantity x price,PASS,0,items,Absolute screening tolerance: 0.01; recorded values retained.
+Discount = sales x discount rate,WARN,10029,items,Absolute screening tolerance: 0.01; recorded values retained.
+Net amount = sales - discount,WARN,1224,items,Absolute screening tolerance: 0.01; recorded values retained.
+Profit = net amount x profit ratio,WARN,65390,items,Absolute screening tolerance: 0.01; recorded values retained.
+Negative recorded item profits,INFO,33784,items,Valid source values retained.
+Negative reported profit ratios,INFO,33784,items,Valid source values retained.
+Initial order count,PASS,0,checks,Actual=65752; Expected=65752
+Initial item count,PASS,0,checks,Actual=180519; Expected=180519
+Initial quantity total,PASS,0,checks,Actual=384079; Expected=384079
+Distinct products,PASS,0,checks,Actual=118; Expected=118
+Distinct categories,PASS,0,checks,Actual=51; Expected=51
+Distinct departments,PASS,0,checks,Actual=11; Expected=11
+Distinct destinations,PASS,0,checks,Actual=3772; Expected=3772
+Distinct customer segments,PASS,0,checks,Actual=3; Expected=3
+Distinct order statuses,PASS,0,checks,Actual=9; Expected=9
+Fulfilment outcome distribution,PASS,0,checks,
+Shipping mode distribution,PASS,0,checks,
+Calendar coverage: order_datetime,PASS,0,orders,
+Calendar coverage: shipping_datetime,PASS,0,orders,
+Distinct Electronics category IDs,PASS,0,checks,Category IDs 13 and 37 must remain distinct.
+Financial baseline: recorded_line_sales,PASS,0,checks,Actual=36784735.013379842042923; Expected=36784735.013379842042923; Absolute difference=0; Tolerance=0.0001
+Floating-point summation: recorded_line_sales,PASS,0,checks,Pandas vs math.fsum difference=0
+Financial baseline: recorded_discount_amount,PASS,0,checks,Actual=3730378.402592569123954; Expected=3730378.402592569123954; Absolute difference=0; Tolerance=0.0001
+Floating-point summation: recorded_discount_amount,PASS,0,checks,Pandas vs math.fsum difference=4.65661287308e-10
+Financial baseline: recorded_net_amount,PASS,0,checks,Actual=33054402.380216613411903; Expected=33054402.380216613411903; Absolute difference=0; Tolerance=0.0001
+Floating-point summation: recorded_net_amount,PASS,0,checks,Pandas vs math.fsum difference=0
+Financial baseline: recorded_item_profit,PASS,0,checks,Actual=3966902.974050357006490; Expected=3966902.974050357006490; Absolute difference=0; Tolerance=0.0001
+Floating-point summation: recorded_item_profit,PASS,0,checks,Pandas vs math.fsum difference=0
+Exact Phase 2 core reconciliation,PASS,0,checks,
+Duplicate outlier reference IDs,PASS,0,items,
+Missing outlier reference values,PASS,0,values,
+Missing item flag coverage,PASS,0,items,
+Unexpected flag reference IDs,PASS,0,items,
+Initial outlier flag count,PASS,0,checks,Actual=25789; Expected=25789
+Items with at least one IQR flag,INFO,25789,items,Existing Phase 2 flags; no records removed.

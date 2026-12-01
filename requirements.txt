@@ -1,7 +1,9 @@
 pandas
+numpy
 duckdb
 pyarrow
 ipykernel
 pytest
 psycopg[binary]>=3.2,<4
 matplotlib>=3.10,<4
+python-dotenv>=1.0,<2
