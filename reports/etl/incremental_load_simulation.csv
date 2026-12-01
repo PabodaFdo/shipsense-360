@@ -1,0 +1,4 @@
+﻿label,batch_id,status,source_rows,inserted_orders,inserted_items,cumulative_orders,cumulative_items,dimension_rows,source_sha256,duration_seconds,replay_status,final_reconciliation
+2015,166,SUCCEEDED,62650,20904,62650,20904,62650,2617,cbd6cf59b3ec5fe1af24ada681b649caabab81f6d1e9f7309b4b3d212e54a4be,44.428,SKIPPED,PASS
+2016,167,SUCCEEDED,62550,20859,62550,41763,125200,4502,5f605b9cf19aba0766e821d8b4ea21f769ec05cbddc9eee9003c8038125480d2,52.187,SKIPPED,PASS
+2017_2018,168,SUCCEEDED,55319,23989,55319,65752,180519,5050,831cc881ff5c92a5de071715b6dcdcbef13b7eaf1274ac413e2f0e09fcdb91f4,32.665,SKIPPED,PASS

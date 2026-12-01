@@ -1,0 +1,28 @@
+﻿batch_id,execution_status,check,expected,actual,absolute_difference,tolerance,status
+140,DRY_RUN_SUCCEEDED,Audit batch metadata and STARTED status,True,True,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Exact source-to-staging records,180519,180519,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Source checksum,fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6,fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6,,,PASS
+140,DRY_RUN_SUCCEEDED,Staging-to-core item count,180519,180519,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Exact Phase 2 core references,True,True,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Phase 2 outlier reference integrity,True,True,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,dim_date row count,1134,1134,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,dim_shipping_mode row count,5,5,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,dim_destination row count,3773,3773,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,dim_customer_segment row count,4,4,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,dim_product row count,119,119,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,dim_fulfillment_outcome row count,5,5,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,dim_order_status row count,10,10,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Total dimension rows,5050,5050,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Dimension attributes and calendar,True,True,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Reserved unknown dimension members,7,7,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Exact core-to-order fact records,65752,65752,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Order aggregates and dimension relationships,True,True,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Exact core-to-item fact records,180519,180519,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Item quantity total,384079,384079,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Item parent and shared dimension relationships,True,True,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Seven recorded financial fields preserved,True,True,0.0,,PASS
+140,DRY_RUN_SUCCEEDED,Financial total: recorded_line_sales,36784735.01337984,36784735.01340037,2.0526349544525146e-05,0.0001,PASS
+140,DRY_RUN_SUCCEEDED,Financial total: recorded_discount_amount,3730378.402592569,3730378.4025927465,1.7741695046424866e-07,0.0001,PASS
+140,DRY_RUN_SUCCEEDED,Financial total: recorded_net_amount,33054402.380216613,33054402.380234994,1.8380582332611084e-05,0.0001,PASS
+140,DRY_RUN_SUCCEEDED,Financial total: recorded_item_profit,3966902.974050357,3966902.974050299,5.820766091346741e-08,0.0001,PASS
+140,DRY_RUN_SUCCEEDED,Phase 3 SQL acceptance block,True,True,0.0,,PASS
