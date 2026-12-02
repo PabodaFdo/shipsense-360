@@ -1,15 +1,15 @@
 # ShipSense 360
 
-**Supply Chain Intelligence, Fulfillment Risk Prediction & Decision Support Platform**
+**Supply Chain Intelligence & Business Analytics Platform**
 
-An end-to-end, industry-oriented data science and analytics portfolio project that transforms historical supply chain records into reliable business intelligence and, in later phases, validated predictive insights.
+An industry-oriented data engineering, analytics and business intelligence portfolio project that transforms historical supply chain records into validated descriptive and diagnostic business insights.
 
-![Status](https://img.shields.io/badge/Development-Phase%204%20verified-success)
+![Status](https://img.shields.io/badge/Development-Phase%205%20SQL%20verified-success)
 ![Python](https://img.shields.io/badge/Python-3.13.13-3776AB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18.4-336791)
 ![Tests](https://img.shields.io/badge/Pre--deployment%20tests-116%20passed-success)
 
-> **Project status (1 December 2026):** Phases 0–4 are technically implemented and verified. The local PostgreSQL warehouse is populated and independently reconciled. SQL analytical marts, statistical modelling, machine learning, dashboards and application development are planned next. This is an individual portfolio project, not a production deployment.
+> **Project status (2 December 2026):** Phases 0–4 are verified and committed. Phase 5 SQL marts, business queries, performance experiments and integrated validation are technically verified. The Phase 5 completion report records the final documentation and repository exit-gate checklist. Next: Phase 6 Python EDA, then Power BI/DAX. This is an individual portfolio project, not a production deployment.
 
 ## Table of Contents
 
@@ -21,6 +21,7 @@ An end-to-end, industry-oriented data science and analytics portfolio project th
 - [Data Warehouse](#data-warehouse)
 - [ETL Pipeline](#etl-pipeline)
 - [Verified Results](#verified-results)
+- [SQL Analytics and Data Marts](#sql-analytics-and-data-marts)
 - [Data Quality and Analytical Rules](#data-quality-and-analytical-rules)
 - [Repository Structure](#repository-structure)
 - [Getting Started](#getting-started)
@@ -33,7 +34,7 @@ An end-to-end, industry-oriented data science and analytics portfolio project th
 
 Global retail supply chains generate operational data across orders, products, customer segments, geography, shipping methods and commercial transactions. Reliable decision-making requires these records to be validated, integrated and analysed at the correct level of detail.
 
-ShipSense 360 is designed as a centralized decision-support platform combining data engineering, dimensional modelling, SQL analytics, statistical inference, machine learning, business intelligence and software engineering. It uses real historical DataCo records within a fictional business scenario.
+ShipSense 360 combines data engineering, dimensional modelling, SQL analytics, descriptive and diagnostic Python analysis, business analysis and business intelligence. It uses historical DataCo records within a fictional business scenario. Under the V3.0 scope, statistical modelling and machine learning are separate future portfolio projects; forecasting, FastAPI and Streamlit are not required for this project.
 
 The implementation prioritizes reproducibility, source-value preservation, transparent business definitions, privacy-aware processing and efficient execution on an 8 GB RAM laptop.
 
@@ -42,9 +43,9 @@ The implementation prioritizes reproducibility, source-value preservation, trans
 - Establish a reliable analytical foundation for order fulfillment and shipping performance.
 - Identify order-volume trends, geographical performance differences and shipping-mode risks.
 - Evaluate recorded sales, discounts, net amounts, item profits and customer-segment performance.
-- Investigate relationships between order characteristics and late fulfillment through statistical analysis.
-- Develop and evaluate leakage-controlled fulfillment-risk prediction models in later phases.
-- Communicate evidence, uncertainty and actionable recommendations through dashboards and decision-support applications.
+- Investigate historical order composition, fulfillment patterns and data-quality limitations using descriptive analysis.
+- Reconcile business KPIs across PostgreSQL, Python and Power BI under equivalent filter contexts.
+- Communicate evidence, limitations and actionable investigation priorities through business reports and Power BI dashboards.
 
 ## Dataset
 
@@ -91,7 +92,7 @@ SHA-256: fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6
 
 ## Technology Stack
 
-| Layer | Implemented through Phase 4 |
+| Layer | Implemented through Phase 5 SQL validation |
 |---|---|
 | Programming | Python 3.13.13 |
 | Development | VS Code, Jupyter Notebook |
@@ -104,7 +105,7 @@ SHA-256: fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6
 | Testing | pytest |
 | Version control and documentation | Git, GitHub, Markdown, Mermaid |
 
-Planned technologies for subsequent phases include SciPy, Statsmodels, Seaborn, Scikit-learn, XGBoost, SHAP, Power BI/DAX, FastAPI and Streamlit. These components are not presented as implemented features.
+Planned reporting technologies include Power BI and DAX; Python EDA will reuse the existing analytical stack and add visualization dependencies only when justified. These downstream deliverables are not yet implemented.
 
 ## System Architecture
 
@@ -124,13 +125,17 @@ flowchart TD
     A --> I
     R --> I
     I --> J[Committed PostgreSQL warehouse]
-    J -. Planned .-> K[SQL analytical marts]
-    K -. Planned .-> L[Business intelligence and Power BI]
-    K -. Planned .-> M[Statistical and predictive analytics]
-    M -. Planned .-> N[FastAPI and Streamlit]
+    J --> K[Logistics mart: order grain]
+    J --> M[Commercial mart: item grain]
+    K --> Q[Validated business SQL and KPI reconciliation]
+    M --> Q
+    K -. Planned .-> EDA[Python descriptive EDA]
+    M -. Planned .-> EDA
+    J -. Planned .-> L[Power BI semantic model and DAX]
+    EDA -. Planned .-> L
 ```
 
-Solid arrows represent implemented Phase 0–4 processing; dotted arrows indicate planned downstream capabilities. Batch audit, transaction control and validation support the implemented loading stages.
+Solid arrows represent implemented and technically validated Phase 0–5 processing; dotted arrows indicate planned downstream capabilities. Batch audit, transaction control and validation support the implemented loading stages.
 
 ## Data Warehouse
 
@@ -141,7 +146,7 @@ The database `shipsense360` implements a **fact constellation** with two fact ta
 | `staging` | Approved raw source values and batch-level staging |
 | `audit` | Source checksums, execution status, row counts, timestamps and error categories |
 | `warehouse` | Dimensional tables and analytical facts |
-| `mart` | Reserved for Phase 5 analytical marts |
+| `mart` | 18 standard analytical views: 8 logistics and 10 commercial |
 
 ### Fact tables
 
@@ -247,6 +252,51 @@ The complete simulation took 140.27 seconds, including verification overhead. Al
 
 This demonstrates historical append-only incremental behavior, not live ingestion, CDC or production incremental recovery. Timings are observed local executions, not controlled performance benchmarks.
 
+## SQL Analytics and Data Marts
+
+Phase 5 uses standard PostgreSQL views over the committed warehouse. The logistics base preserves one row per order; the commercial base preserves one row per item. Each aggregate view is a separate reporting grain. No raw fact-to-fact join is used to calculate order KPIs.
+
+| Layer | Base view | Base rows | Aggregate views |
+|---|---|---:|---:|
+| Logistics | `mart.vw_logistics_order_base` | 65,752 | 7 |
+| Commercial | `mart.vw_commercial_item_base` | 180,519 | 9 |
+
+The [business KPI dictionary](docs/data_dictionary/business_kpi_dictionary.md) defines 17 KPIs, including eligibility, denominators, date roles, units and null semantics. Order date is the default; shipping date is an explicit alternative. Commercial amounts include all recorded items, including cancelled orders and negative recorded profit.
+
+### Verified business reference values — Batch 173
+
+| Metric | Value |
+|---|---:|
+| Unique orders | 65,752 |
+| Eligible fulfillment orders | 62,897 |
+| Observed late orders | 36,048 |
+| Cancelled orders | 2,855 |
+| Observed late fulfillment rate | 57.3127% |
+| Cancellation rate | 4.3421% |
+| Average actual shipping duration | 3.501518 calendar days |
+| Average scheduled duration | 2.935625 calendar days |
+| Average signed duration difference | +0.565893 calendar days |
+| Order items / quantity | 180,519 / 384,079 |
+| Recorded line sales | 36,784,735.01 |
+| Recorded discount amount | 3,730,378.40 |
+| Recorded net amount | 33,054,402.38 |
+| Recorded item profit | 3,966,902.97 |
+
+Amounts above are rounded for display; source currency and accounting recognition are not established. Full-precision financial reconciliation retains the absolute tolerance of `0.0001`. The eligible population excludes cancelled, unknown and conflicting outcomes; unknown and conflicting counts are zero in this snapshot.
+
+### Selected business findings
+
+- First Class has a 100% observed eligible late rate (9,602 / 9,602); Standard Class contributes the most late orders (14,995, about 41.60% of all late orders). Investigate source labels and scheduling definitions rather than asserting causes.
+- Fishing is the largest recorded-sales category; the top eight categories account for about 84.86% of recorded line sales. Three products report negative aggregate recorded profit; their small populations require caution.
+- Single-item orders increase from 21.36% in September 2017 to 97.00% in October and 100% from November 2017 through January 2018. Monthly composition reconciles in all 37 observed months; the underlying cause and source completeness are unknown.
+- Direct order-to-item joins inflate summed order components: 180,519 instead of 65,752. The weighted overall late rate is 57.3127%, not the unweighted mean of the 92 regional-mode rates (66.3584%).
+
+### SQL validation and performance
+
+The business portfolio covers 13 questions across 16 result sets (426 rows, excluding metadata). The integrated acceptance script revision 2 passed all nine assertion blocks and seven representative filter scenarios, with zero relationship mismatches and exit code 0. Six representative queries were benchmarked. A controlled P04 memory experiment reduced median execution time from 265.530 ms to 215.477 ms (18.85%) and eliminated observed temporary spill, with exact result-equivalence assertions. All 26 indexes and 18 standard views were retained; the 16 MiB `work_mem` setting is optional and transaction-local, not a global change.
+
+See the [Phase 5 completion evidence](docs/architecture/phase5_completion.md), [SQL analytics runbook](docs/architecture/sql_analytics_runbook.md), [business analysis](reports/sql_analytics/business_sql_analysis.md), [performance analysis](reports/sql_analytics/sql_performance_analysis.md) and [integrated validation](reports/sql_analytics/mart_integration_validation.md).
+
 ## Data Quality and Analytical Rules
 
 The central core validation gate recorded **54 PASS, 3 WARN, 3 INFO and 0 FAIL**. The broader core validation report contains 60 PASS, 3 WARN, 4 INFO and 0 FAIL, including additional reference checks.
@@ -266,11 +316,11 @@ Commercial checks use a `0.01` absolute screening tolerance; findings may overla
 
 - Count unique orders at fulfillment-fact grain, not item-fact grain. Avoid duplicating order measures through item-level joins.
 - Shipping timestamps represent shipment, not confirmed final customer receipt; source timestamps have no verified timezone.
-- Late fulfillment rate uses non-cancelled orders as its proposed denominator. Cancellation rate uses all orders. Non-cancelled orders are not necessarily delivered orders.
+- Late fulfillment rate uses eligible, consistent, non-cancelled orders as its denominator; unknown and conflicting outcomes are excluded. Cancellation rate uses all orders. Non-cancelled orders are not necessarily delivered orders.
 - Preserve source delivery-status labels, actual calendar shipping days and signed actual-minus-scheduled differences.
 - Aggregate recorded item sales, discounts, net amounts and profits once per item. Do not multiply recorded line sales by quantity again or reconstruct amounts from published rates.
 - Product and category IDs are authoritative identifiers within this source: category IDs 13 and 37 both carry the label Electronics and remain distinct.
-- Exclude post-order outcomes, actual shipment dates and other unavailable-at-prediction-time fields from future pre-fulfillment risk features.
+- Recompute rates and duration averages from additive numerators and eligible denominators. Return NULL for undefined rates; preserve separate date roles and product-filtered distinct-parent membership.
 
 ### Source fulfillment distribution
 
@@ -284,7 +334,7 @@ Commercial checks use a `0.01` absolute screening tolerance; findings may overla
 
 ## Repository Structure
 
-Selected implemented files and directories through Phase 4:
+Selected implemented files and directories through Phase 5:
 
 ```text
 shipsense-360/
@@ -327,23 +377,39 @@ shipsense-360/
 │   ├── staging/
 │   ├── dimensions/
 │   ├── facts/
+│   ├── marts/
+│   ├── queries/
 │   └── tests/
 ├── docs/
 │   ├── business_analysis/
 │   ├── architecture/
 │   │   ├── warehouse_architecture.md
-│   │   └── etl_architecture.md
+│   │   ├── etl_architecture.md
+│   │   ├── phase5_warehouse_checkpoint.md
+│   │   ├── logistics_mart_architecture.md
+│   │   ├── commercial_mart_architecture.md
+│   │   ├── sql_analytics_runbook.md
+│   │   └── phase5_completion.md
 │   ├── data_dictionary/
+│   │   └── business_kpi_dictionary.md
 │   └── etl/
 │       ├── etl_runbook.md
 │       └── phase4_completion.md
 ├── reports/
 │   ├── data_profiling/
-│   └── etl/
-│       ├── core_validation.csv
-│       ├── warehouse_reconciliation.csv
-│       ├── warehouse_reconciliation_dry_run.csv
-│       └── incremental_load_simulation.csv
+│   ├── etl/
+│   │   ├── core_validation.csv
+│   │   ├── warehouse_reconciliation.csv
+│   │   ├── warehouse_reconciliation_dry_run.csv
+│   │   └── incremental_load_simulation.csv
+│   └── sql_analytics/
+│       ├── kpi_reference_baseline.csv
+│       ├── kpi_contract_validation.md
+│       ├── logistics_mart_validation.md
+│       ├── commercial_mart_validation.md
+│       ├── business_sql_analysis.md
+│       ├── sql_performance_analysis.md
+│       └── mart_integration_validation.md
 └── tests/
 ```
 
@@ -428,6 +494,10 @@ python -m src.validation.committed_load --verify-replay
 
 Expected replay result: `SKIPPED`, zero new audit or fact rows, stable surrogate keys and final verification PASS. The replay option invokes the permanent-mode controller; it is not a generic read-only operation. The verifier is designed for a single successful initial batch.
 
+### 7. Deploy or verify the SQL analytical layer
+
+Follow the [SQL analytics runbook](docs/architecture/sql_analytics_runbook.md) for the dependency-ordered view deployment and acceptance commands. Existing validated marts do not need redeployment. The integrated validation is read-only and specific to the original verified snapshot; do not reset or reload the warehouse to execute it.
+
 ## Testing and Monitoring
 
 ### Automated testing
@@ -453,7 +523,7 @@ For the original populated snapshot:
 psql -h localhost -p 5432 -U postgres -d shipsense360 -v ON_ERROR_STOP=1 -f sql/tests/08_reconcile_warehouse_data.sql
 ```
 
-This read-only SQL script checks warehouse counts, relationships and aggregate baselines. It complements, but does not replace, exact Python source-to-target verification.
+This read-only SQL script checks warehouse counts, relationships and aggregate baselines. It complements, but does not replace, exact Python source-to-target verification. For Phase 5, the integrated mart acceptance test is `sql/tests/23_validate_mart_integration.sql` (revision 2). See the SQL runbook for all prerequisite, deployment, query and validation scripts. The completed tests need not be repeated for a documentation-only checkpoint.
 
 ### Audit monitoring
 
@@ -491,36 +561,45 @@ Execution logs are stored locally in `data/processed/etl_logs/`. Aggregate recon
 | [Dry-run reconciliation report](reports/etl/warehouse_reconciliation_dry_run.csv) | Batch 140 verification evidence |
 | [Committed reconciliation report](reports/etl/warehouse_reconciliation.csv) | Batch 173 permanent-load evidence |
 | [Incremental simulation report](reports/etl/incremental_load_simulation.csv) | Three committed historical batches and replay results |
+| [Phase 5 warehouse checkpoint](docs/architecture/phase5_warehouse_checkpoint.md) | Warehouse readiness |
+| [Business KPI dictionary](docs/data_dictionary/business_kpi_dictionary.md) | 17 metric contracts |
+| [Logistics mart architecture](docs/architecture/logistics_mart_architecture.md) | Order-grain views |
+| [Commercial mart architecture](docs/architecture/commercial_mart_architecture.md) | Item-grain views |
+| [KPI baseline](reports/sql_analytics/kpi_reference_baseline.csv) | Historical reference values |
+| [KPI validation](reports/sql_analytics/kpi_contract_validation.md) | Metric and edge-case checks |
+| [Logistics validation](reports/sql_analytics/logistics_mart_validation.md) | Logistics base and aggregate checks |
+| [Commercial validation](reports/sql_analytics/commercial_mart_validation.md) | Commercial base and aggregate checks |
+| [SQL analytics runbook](docs/architecture/sql_analytics_runbook.md) | Dependency order, commands and safety |
+| [Business SQL analysis](reports/sql_analytics/business_sql_analysis.md) | 13 questions and actual findings |
+| [SQL performance analysis](reports/sql_analytics/sql_performance_analysis.md) | Benchmark evidence and tuning decisions |
+| [Mart integration validation](reports/sql_analytics/mart_integration_validation.md) | Filter and relationship acceptance |
+| [Phase 5 completion evidence](docs/architecture/phase5_completion.md) | Exit-gate evidence and EDA handoff |
 
 ## Development Roadmap
 
-| Phase | Development area | Status |
+| Phase | Development area (V3.0) | Status |
 |---:|---|---|
 | 0 | Environment and GitHub setup | Completed |
 | 1 | Business requirements | Completed |
 | 2 | Dataset profiling | Completed |
 | 3 | Warehouse architecture and dimensional modelling | Completed |
-| 4 | ETL development and warehouse population | Technically verified |
-| 5 | SQL analytics and data marts | Next |
-| 6 | Exploratory data analysis | Planned |
-| 7 | Statistical inference and regression | Planned |
-| 8 | PCA, Bayesian methods, time-series and experimental design | Planned |
-| 9 | ML task definition and leakage assessment | Planned |
-| 10 | Feature engineering and model development | Planned |
-| 11 | Model validation and explainability | Planned |
-| 12 | Power BI reporting | Planned |
-| 13 | FastAPI and Streamlit development | Planned |
-| 14 | Testing, monitoring and validation | Planned |
-| 15 | Documentation, portfolio release and interview preparation | Planned |
+| 4 | ETL development and warehouse population | Verified and committed |
+| 5 | SQL analytics and data marts | SQL technically verified; see completion evidence |
+| 6 | Python exploratory data analysis | Next, after Phase 5 exit gate |
+| 7 | Power BI and DAX | Planned |
+| 8 | Testing and validation | Planned |
+| 9 | Documentation and portfolio release | Planned |
+
+Statistical modelling, machine learning, forecasting and separate application deployment are outside the required V3.0 scope.
 
 ## Limitations and Responsible Use
 
 - The historical source is not a live supply chain system; simulated incremental loads do not implement live CDC, streaming, deletes or late-arriving updates.
 - Shipment dates and source fulfillment labels do not establish confirmed final customer delivery. Geography, source currency and accounting interpretation remain unverified.
 - Financial warnings and outlier flags are retained and documented rather than silently corrected.
-- Predictive accuracy, model calibration, statistical conclusions, dashboard performance and business intervention effectiveness have not yet been evaluated.
+- Descriptive comparisons do not establish causes or predict outcomes. The late-2017 composition shift and First Class outcome pattern require further investigation. 2018 is a partial annual period; calendar coverage does not establish complete source observations. Python/SQL and DAX/SQL parity are pending.
 - Monitoring currently consists of local audit records, console/file logs and reconciliation reports; scheduling, automated alerting, production access controls and disaster recovery are not implemented or fully tested.
-- Local execution times are hardware-dependent. Peak RAM and query performance have not been benchmarked systematically.
+- Local query benchmarks cover six representative queries and three executions per condition, not concurrent production workloads, cold-cache guarantees, end-to-end dashboard latency or peak process memory.
 - Raw data, local Parquet files, credentials, virtual environments, temporary partitions and execution logs must remain outside Git. Repository synchronization does not back up PostgreSQL or ignored datasets.
 
 ## Acknowledgements

@@ -9,7 +9,7 @@
 | Phase / step | 5 — SQL Analytics and Data Marts / 5.2 |
 | Dictionary version | 1.1 |
 | Prepared | 2026-12-02 |
-| Status | Baseline recheck and KPI contract validation passed; Git checkpoint pending |
+| Status | Baseline and KPI contract validation passed; Step 5.2 committed at `8902467`; integrated reconciliation passed at Step 5.7 |
 | Database | shipsense360 (PostgreSQL 18.4) |
 | Reference snapshot | Permanent ETL batch 173; original validated DataCo snapshot |
 | Reference SQL | `sql/queries/09_kpi_reference_baseline.sql` |
@@ -192,4 +192,4 @@ Any change to grain, eligibility, date basis, financial semantics or denominator
 
 Version 1.1 records the successful Step 5.2C validation and links its evidence without changing the 17 KPI definitions or reference baseline values.
 
-Next: Step 5.2D — review and commit the KPI dictionary, reference SQL, validation SQL and evidence. After verifying Git synchronization, proceed to Step 5.3 — Logistics Performance Mart.
+Phase 5 status update (2026-12-02): Steps 5.2–5.7 are verified and committed, including the revision 2 integrated reconciliation (latest checkpoint `da35cfa`). The final Phase 5 documentation checkpoint remains pending. The next analytical phase is Python EDA, followed by Power BI/DAX; both must reconcile to these contracts. This administrative status update does not change KPI contract version 1.1 or any metric definition.
