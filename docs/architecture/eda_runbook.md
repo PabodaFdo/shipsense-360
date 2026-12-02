@@ -320,7 +320,7 @@ The classification precedence is:
 
 
 
-Cancellation counts use all orders as their denominator.
+Cancellation rates use all orders as their denominator.
 
 
 
@@ -895,3 +895,286 @@ Descriptive Statistics and Distributions.
 This runbook will be extended as subsequent Phase 6
 
 analytical capabilities are implemented.
+
+
+## 18. Descriptive Statistics and Distribution Analysis
+
+### 18.1 Implementation Status
+
+| Property | Value |
+|---|---|
+| Milestone | Phase 6.4 |
+| Validation date | 2026-12-02 |
+| Numerical variables analyzed | 11 |
+| Logistics analytical population | 62,897 eligible orders |
+| Commercial analytical population | 180,519 order items |
+| Generated figures | 7 |
+| Notebook validation | Passed |
+
+This milestone extends the reconciled analytical workflow
+with descriptive numerical statistics, frequency
+distributions, financial histograms, and business
+contribution analysis.
+
+The historical extraction and reconciliation results
+documented in the preceding sections remain unchanged.
+
+### 18.2 Analytical Population Rules
+
+Shipping-duration analysis includes eligible orders only.
+
+The 2,855 non-eligible orders remain in the original
+logistics dataset.
+
+Commercial analysis includes all recorded order items,
+including items associated with cancelled orders.
+
+Negative-profit records and extreme financial observations
+are retained.
+
+No source records are deleted, modified, capped, or
+winsorized.
+
+### 18.3 Descriptive Statistical Methodology
+
+Three logistics variables and eight commercial variables
+are summarized.
+
+The descriptive measures include:
+
+- Observation count and missing-value count.
+- Arithmetic mean and median.
+- Standard deviation using ddof=1.
+- Minimum and maximum.
+- First and ninety-ninth percentiles.
+- First and third quartiles.
+- Interquartile range and observed range.
+
+Percentiles use linear interpolation.
+
+Identifiers and dimension keys are excluded from
+numerical descriptive statistics.
+
+### 18.4 Logistics Descriptive Results
+
+| Measure | Mean | Median | Standard deviation |
+|---|---:|---:|---:|
+| Actual shipping days | 3.501518 | 3 | 1.623744 |
+| Scheduled shipping days | 2.935625 | 4 | 1.373760 |
+| Signed duration difference | 0.565893 | 1 | 1.493803 |
+
+All shipping durations are expressed in calendar days.
+
+The actual shipping duration ranges from zero to six days.
+The signed duration difference ranges from minus two to
+positive four days.
+
+These measures do not establish confirmed final customer
+receipt times.
+
+### 18.5 Fulfillment Delay Severity
+
+| Measure | Observed value |
+|---|---:|
+| Eligible orders | 62,897 |
+| Early orders | 15,127 |
+| On-schedule orders | 11,722 |
+| Late orders | 36,048 |
+| Total positive delay days | 58,330 |
+| Absolute early days | 22,737 |
+| Net signed difference days | 35,593 |
+| Average delay among late orders | 1.6181 |
+
+| Days late | Orders | Share of late orders (%) | Positive delay days |
+|---|---:|---:|---:|
+| 1 | 21,130 | 58.6163 | 21,130 |
+| 2 | 10,010 | 27.7685 | 20,020 |
+| 3 | 2,452 | 6.8020 | 7,356 |
+| 4 | 2,456 | 6.8131 | 9,824 |
+
+One-day and two-day delays account for 86.3848% of late
+orders and approximately 70.55% of accumulated positive
+delay days.
+
+Three-day and four-day delays account for approximately
+29.45% of accumulated positive delay days despite
+representing only 13.6152% of late orders.
+
+Delay frequency and severity should therefore be
+considered separately when prioritizing operational
+investigations.
+
+### 18.6 Commercial Quantity Contribution
+
+| Item group | Item records | Recorded units | Unit contribution (%) |
+|---|---:|---:|---:|
+| Single-unit | 99,134 | 99,134 | 25.8108 |
+| Multi-unit | 81,385 | 284,945 | 74.1892 |
+| Total | 180,519 | 384,079 | 100.0000 |
+
+Single-unit records represent 54.9161% of all item
+records but contribute only 25.8108% of recorded units.
+
+Multi-unit records contribute approximately 74.19%
+of recorded unit volume.
+
+Item-level quantity must not be confused with the total
+quantity or number of items within an order.
+
+### 18.7 Commercial Profit Decomposition
+
+| Profit classification | Items | Share of items (%) |
+|---|---:|---:|
+| Negative | 33,784 | 18.7149 |
+| Zero | 1,177 | 0.6520 |
+| Positive | 145,558 | 80.6331 |
+
+| Recorded profit measure | Source amount units |
+|---|---:|
+| Positive recorded profit | 7,850,450.319819 |
+| Negative recorded profit | -3,883,547.345769 |
+| Net recorded profit | 3,966,902.974050 |
+
+Negative recorded profit offsets 49.4691% of accumulated
+positive recorded profit.
+
+The average negative recorded profit per negative-profit
+item is -114.952266.
+
+The average positive recorded profit per positive-profit
+item is 53.933486.
+
+These measures describe recorded financial amounts.
+They do not establish recognized accounting profit,
+recoverable losses, or causal relationships.
+
+### 18.8 Lower-Tail Profit Concentration
+
+The first profit percentile is approximately -415.599402.
+
+| Measure | Observed result |
+|---|---:|
+| Items below the first percentile | 1,806 |
+| Share of all item records | 1.000449% |
+| Share of negative-profit items | 5.345726% |
+| Approximate lower-tail recorded profit | -1.110378 million |
+| Share of absolute negative recorded profit | 28.591839% |
+
+Approximately 1% of all item records account for
+28.59% of accumulated absolute negative recorded profit.
+
+This concentration supports further investigation
+across product, category, market, discount, and temporal
+dimensions.
+
+Extreme observations remain in all full-population
+financial calculations.
+
+### 18.9 Histogram Coverage
+
+Seven full-range histograms include all 180,519
+commercial item records.
+
+The additional detailed profit histogram uses a
+first-to-ninety-ninth percentile viewing range.
+
+| Detailed profit-view measure | Result |
+|---|---:|
+| Included records | 176,914 |
+| Below viewing range | 1,806 |
+| Above viewing range | 1,799 |
+| Total population | 180,519 |
+| Included percentage | 98.0030% |
+
+The detailed view changes visualization coverage only.
+
+Histogram percentages use the full commercial item
+population as their denominator.
+
+### 18.10 Figure Inventory
+
+All figures are stored under reports/eda/figures/.
+
+| Figure | Filename |
+|---|---|
+| 01 | 01_shipping_duration_distribution.png |
+| 02 | 02_shipping_duration_boxplots.png |
+| 03 | 03_shipping_duration_difference.png |
+| 04 | 04_item_quantity_distribution.png |
+| 05 | 05_recorded_amount_distributions.png |
+| 06 | 06_recorded_profit_distribution.png |
+| 07 | 07_reported_rate_distributions.png |
+
+The figures are generated using Matplotlib and exported
+as PNG images at 150 DPI.
+
+Discrete measures use integer-category frequencies.
+Financial histograms use equal-width numerical bins.
+
+Shipping-duration box plots use the conventional
+1.5 x IQR whisker rule.
+
+All seven figures passed file-readability validation.
+Their supplied visual representations were reviewed
+for titles, labels, legends, and presentation quality.
+
+### 18.11 Final Validation Evidence
+
+| Validation | Result |
+|---|---|
+| Descriptive variable coverage | 11 of 11 passed |
+| Missing and non-finite value checks | Passed |
+| Logistics mean reconciliation | Passed |
+| Frequency-weighted duration totals | Passed |
+| Fulfillment outcome partition | Passed |
+| Commercial quantity reconciliation | Passed |
+| Histogram population coverage | 8 of 8 passed |
+| Recorded profit decomposition | Passed |
+| Lower-tail contribution validation | Passed |
+| Original analytical population preservation | Passed |
+| Generated figures | 7 of 7 passed |
+| Notebook cells | 20 |
+| Markdown cells | 10 |
+| Code cells | 10 |
+| Sequential execution counts | 1 through 10 |
+| Notebook error outputs | 0 |
+
+### 18.12 Business Investigation Priorities
+
+The observed distribution patterns establish the
+following priorities:
+
+1. Identify shipping modes and regions with concentrated
+   fulfillment delays.
+
+2. Evaluate both delay frequency and accumulated
+   positive delay days.
+
+3. Investigate product and category concentrations of
+   recorded negative profit.
+
+4. Examine lower-tail profit contributions without
+   automatically excluding extreme observations.
+
+5. Investigate temporal changes in item quantity and
+   order composition.
+
+These priorities are descriptive investigation
+recommendations rather than confirmed root causes
+or quantified business savings.
+
+The additional contribution measures are exploratory
+analytical measures and do not replace the approved
+Phase 5 business KPI contracts.
+
+### 18.13 Next Implementation Milestone
+
+The next milestone is Phase 6.5:
+Logistics Performance Analysis.
+
+Subsequent analysis will examine shipping modes,
+markets, regions, delay severity, cancellation behavior,
+and potential operational improvement priorities.
+
+All downstream analysis remains conditional on
+successful SQL-Python KPI reconciliation.
