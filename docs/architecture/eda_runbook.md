@@ -1613,3 +1613,259 @@ category concentration, and commercial loss patterns.
 
 All subsequent analytical work remains conditional
 on successful SQL-Python KPI reconciliation.
+
+
+## Phase 6.6 — Commercial Performance Analysis
+
+### Objective
+
+Evaluate recorded commercial performance across the validated item-grain analytical mart using descriptive financial, portfolio, concentration, discount, geographical, and customer segment analysis.
+
+The analysis preserves the established commercial KPI contracts and includes all recorded commercial items, including those associated with cancelled orders.
+
+### Analytical Population
+
+| Measure | Validated value |
+|---|---:|
+| Recorded item records | 180,519 |
+| Distinct parent orders | 65,752 |
+| Recorded units | 384,079 |
+| Product groups | 118 |
+| Category groups | 51 |
+| Department groups | 11 |
+| Markets | 5 |
+| Regions | 23 |
+| Customer segments | 3 |
+| Discount bands | 6 |
+
+### Implemented Analysis
+
+| Step | Analytical component | Result |
+|---|---|---|
+| 6.6A | Overall commercial performance | PASS |
+| 6.6B | Product, category, and department analysis | PASS |
+| 6.6C | Sales concentration and Pareto analysis | PASS |
+| 6.6D | Negative-profit concentration | PASS |
+| 6.6E | Discount bands and observed profitability | PASS |
+| 6.6F | Market, region, and customer segment performance | PASS |
+
+### Overall Commercial Performance
+
+| Measure | Observed value |
+|---|---:|
+| Recorded line sales | 36,784,735.0134 |
+| Recorded discount amount | 3,730,378.4026 |
+| Recorded net amount | 33,054,402.3802 |
+| Recorded item profit | 3,966,902.9741 |
+| Recorded discount-to-sales ratio | 10.1411% |
+| Recorded profit-to-net ratio | 12.0011% |
+| Average recorded sales per order | 559.4466 |
+| Average recorded profit per order | 60.3313 |
+
+Financial amounts are expressed in source amount units. No currency or accounting recognition policy is assumed.
+
+The recorded net amount exceeds the implied net amount calculated from recorded sales less recorded discounts by approximately 45.769429 source amount units.
+
+This residual is documented rather than corrected because the commercial KPI contracts preserve recorded source measures.
+
+### Portfolio Performance and Concentration
+
+Product, category, and department summaries preserve their dimensional identifiers and reconcile to the overall commercial totals.
+
+The category dimension contains 51 observed identifiers and 50 distinct names. The two Electronics categories are retained separately using their category identifiers.
+
+| Portfolio dimension | Groups required to reach at least 80% of sales | Total groups | Achieved sales contribution |
+|---|---:|---:|---:|
+| Product | 8 | 118 | 84.7233% |
+| Category | 8 | 51 | 84.8647% |
+| Department | 3 | 11 | 80.7377% |
+
+Product ID 1004 contributes 18.8384% of recorded sales. The Fishing category is the highest-selling category under the recorded source classification.
+
+The Fan Shop department contributes 46.5244% of recorded sales and 46.2365% of recorded profit.
+
+These results demonstrate observed portfolio concentration rather than future demand or confirmed supply dependency.
+
+### Negative-Profit Analysis
+
+| Measure | Observed value |
+|---|---:|
+| Negative-profit items | 33,784 |
+| Negative-profit item rate | 18.7149% |
+| Zero-profit items | 1,177 |
+| Positive-profit items | 145,558 |
+| Positive recorded profit | 7,850,450.319819 |
+| Absolute negative profit | 3,883,547.345769 |
+| Net recorded profit | 3,966,902.974050 |
+| Positive profit offset | 49.4691% |
+
+The ten products ranked highest by absolute negative profit contribute 90.1691% of accumulated negative-profit magnitude.
+
+Three products exhibit negative aggregate recorded profit. Their combined population is 36 item records, and their combined recorded profit is approximately -1,390.63 source amount units.
+
+Negative-profit concentration is distinguished from negative aggregate profitability. High-volume products may contribute substantial negative-profit amounts while retaining positive aggregate recorded profit.
+
+Small product populations require contextual investigation before commercial decisions are made.
+
+### Discount Band Analysis
+
+Source-reported discount rates were normalized to integer basis points solely for consistent band classification.
+
+All 18 distinct observed discount rates were preserved. The maximum normalization difference was 0.000000007, below the permitted classification tolerance of 0.0000001.
+
+| Discount band | Items | Negative-profit rate | Profit-to-net ratio |
+|---|---:|---:|---:|
+| 0% | 10,028 | 18.3785% | 13.0932% |
+| Above 0–5% | 50,143 | 18.6826% | 11.8242% |
+| Above 5–10% | 40,116 | 18.3667% | 12.3041% |
+| Above 10–15% | 30,087 | 18.9451% | 11.7674% |
+| Above 15–20% | 40,116 | 19.0747% | 11.6585% |
+| Above 20–25% | 10,029 | 18.4764% | 12.5157% |
+
+All six discount bands reconcile to the overall commercial and negative-profit populations.
+
+Observed negative-profit frequency and aggregate profit-to-net ratios do not exhibit a consistently monotonic relationship with discount level.
+
+Average recorded profit per item decreases across the observed discount bands, from 26.6666 in the zero-discount band to 19.1342 in the highest band.
+
+The above 0–5% discount band contributes the largest absolute negative-profit amount, approximately 1.173 million source amount units, representing 30.2166% of the overall absolute negative-profit amount.
+
+These descriptive comparisons do not establish discount causality or identify an optimal discount policy.
+
+### Market Commercial Performance
+
+| Market | Recorded sales share | Profit-to-net ratio | Negative-profit rate |
+|---|---:|---:|---:|
+| Europe | 29.5568% | 11.9707% | 18.7455% |
+| LATAM | 27.9399% | 12.1627% | 18.5836% |
+| Pacific Asia | 22.4923% | 11.5378% | 18.9190% |
+| USCA | 13.7735% | 12.3930% | 18.6519% |
+| Africa | 6.2375% | 12.2265% | 18.5810% |
+
+Europe contributes the largest recorded sales and aggregate recorded profit.
+
+Europe and LATAM jointly contribute approximately 57.50% of recorded sales.
+
+USCA exhibits the highest market-level recorded profit-to-net ratio, while Pacific Asia exhibits the lowest ratio and highest negative-profit item rate.
+
+LATAM reports the highest average recorded sales per parent order at 598.1964 source amount units.
+
+### Regional Commercial Performance
+
+Western Europe reports the highest regional recorded sales, aggregate recorded profit, and absolute negative-profit amount.
+
+| Measure | Western Europe |
+|---|---:|
+| Parent orders | 10,010 |
+| Recorded items | 27,109 |
+| Recorded sales | 5,894,380.7651 |
+| Recorded profit | 625,446.0805 |
+| Absolute negative profit | 629,910.2689 |
+| Sales contribution | 16.0240% |
+
+Western Europe is also a logistics investigation priority based on the preceding fulfillment analysis.
+
+Southern Africa exhibits the highest regional profit-to-net ratio at 15.0884%, based on 1,157 item records and 398 parent orders.
+
+Central Africa reports the highest regional negative-profit item rate at 19.9165%.
+
+East Africa reports the highest regional average recorded sales per parent order at 613.7600 source amount units.
+
+Population sizes must accompany regional rankings. Commercial and logistics observations do not establish a causal relationship between shipping performance and profitability.
+
+### Customer Segment Performance
+
+| Segment | Parent orders | Recorded items | Sales share | Profit share | Profit-to-net ratio |
+|---|---:|---:|---:|---:|---:|
+| Consumer | 34,119 | 93,504 | 51.9123% | 52.2697% | 12.0802% |
+| Corporate | 19,856 | 54,789 | 30.3615% | 30.3152% | 11.9890% |
+| Home Office | 11,777 | 32,226 | 17.7262% | 17.4151% | 11.7901% |
+
+The Consumer segment contributes the largest recorded commercial volume and aggregate recorded profit.
+
+The Corporate segment reports the highest average recorded sales per order at 562.4701 source amount units.
+
+The Home Office segment exhibits the highest observed negative-profit item rate at 18.8481%.
+
+Profit-to-net ratios and negative-profit frequencies show relatively narrow differences across the three observed customer segments.
+
+The analysis remains at the customer segment level and does not expose individual customer identities.
+
+### Validation Evidence
+
+The following analytical validations completed successfully:
+
+- Commercial item grain and parent-order coverage.
+- Overall commercial SQL-Python KPI reconciliation.
+- Product, category, and department reconciliation.
+- Product-to-category and product-to-department additive rollups.
+- Category identifier preservation.
+- Pareto ranking and minimum threshold boundary validation.
+- Profit population partitions and financial decomposition.
+- Discount normalization and boundary classification.
+- Discount band population and additive KPI reconciliation.
+- Existing SQL reconciliation evidence for market, region, and customer segment groups.
+- Cross-mart dimensional parent-order count validation.
+- Regional-to-market commercial rollup.
+- Financial ratio and weighted contribution validation.
+- Original analytical population and KPI preservation.
+- Figure generation and readability checks.
+
+The portfolio analysis verified 1,080 SQL-Python KPI comparisons across product, category, and department dimensions.
+
+The market, region, and customer segment analysis verified 186 previously reconciled SQL-Python comparison records.
+
+These comparison counts represent validation evidence for the selected dimensions and are not additional unique comparisons beyond the integrated Phase 6.3 reconciliation inventory.
+
+### Generated Figures
+
+| Figure | Filename |
+|---|---|
+| 14 | `14_overall_commercial_performance.png` |
+| 15 | `15_product_commercial_performance.png` |
+| 16 | `16_category_commercial_performance.png` |
+| 17 | `17_department_commercial_performance.png` |
+| 18 | `18_sales_concentration_pareto.png` |
+| 19 | `19_negative_profit_concentration.png` |
+| 20 | `20_discount_band_profitability.png` |
+| 21 | `21_market_commercial_performance.png` |
+| 22 | `22_regional_commercial_performance.png` |
+| 23 | `23_customer_segment_commercial_performance.png` |
+
+All figures are located in `reports/eda/figures/`.
+
+The commercial analysis adds ten figures, bringing the cumulative EDA figure inventory to 23.
+
+### Business Investigation Priorities
+
+1. Monitor commercial concentration across the leading products, categories, and departments.
+2. Review accumulated negative-profit amounts alongside commercial volume and relative profitability.
+3. Investigate the small set of products exhibiting negative aggregate recorded profit.
+4. Evaluate discount bands alongside product mix and recorded commercial amounts.
+5. Prioritize Europe and Western Europe for coordinated commercial and fulfillment investigation.
+6. Investigate the comparatively lower recorded profit-to-net ratio observed in Pacific Asia.
+7. Monitor the Consumer segment because of its substantial contribution to commercial volume.
+
+### Scope and Limitations
+
+All findings describe the observed historical dataset.
+
+The analysis does not perform hypothesis testing, statistical inference, predictive modelling, machine learning, or forecasting.
+
+Recorded sales and profit are not assumed to represent recognized accounting revenue or standardized accounting profit.
+
+Negative recorded profit does not independently establish financial loss under a specific accounting policy.
+
+Cancelled-order commercial records remain within the approved commercial analytical population.
+
+No causal claims are made about discounts, geography, customer segments, shipping performance, or profitability.
+
+The analysis does not modify warehouse data, ETL processes, source records, or SQL mart definitions.
+
+### Analytical Checkpoint
+
+All six commercial numerical analysis sections have reported successful validation.
+
+The saved notebook contains 42 cells, including 21 Markdown cells and 21 sequentially executed code cells, with zero stored error outputs.
+
+Final repository validation and version-control publication are performed as the Phase 6.6G checkpoint.
