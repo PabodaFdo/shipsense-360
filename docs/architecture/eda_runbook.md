@@ -1178,3 +1178,438 @@ and potential operational improvement priorities.
 
 All downstream analysis remains conditional on
 successful SQL-Python KPI reconciliation.
+
+
+## 19. Logistics Performance Analysis
+
+### 19.1 Implementation Overview
+
+| Property | Value |
+|---|---|
+| Milestone | Phase 6.5 |
+| Validation date | 2026-12-03 |
+| Total logistics orders | 65,752 |
+| Eligible logistics orders | 62,897 |
+| Shipping modes | 4 |
+| Markets | 5 |
+| Regional groups | 23 |
+| Region-mode combinations | 92 |
+| Additional analytical figures | 6 |
+| Total EDA figures | 13 |
+
+This milestone extends the reconciled descriptive
+analytical workflow through dimensional logistics
+performance analysis.
+
+The implementation preserves the established order-level
+analytical grain and approved Phase 5 KPI contracts.
+
+No SQL marts, source records, ETL logic, or analytical
+population definitions were modified.
+
+### 19.2 Analytical Methodology
+
+Fulfillment performance is evaluated using complementary
+analytical perspectives:
+
+- Late fulfillment rate.
+- Absolute late-order volume.
+- Contribution to the overall late-order population.
+- Accumulated positive delay days.
+- Average delay among late orders.
+- Severe delay frequency and contribution.
+- Cancellation rate and cancellation volume.
+
+Late fulfillment rates use eligible orders.
+
+Cancellation rates use all recorded orders.
+
+Average late delay uses late orders only.
+
+Accumulated positive delay days exclude negative
+duration differences associated with early orders.
+
+Three-day and four-day late orders are classified
+as severe delays for exploratory analysis.
+
+This classification is not an independently
+established business SLA.
+
+### 19.3 Shipping Mode Performance
+
+| Shipping mode | Eligible orders | Late orders | Late rate (%) | Late-order contribution (%) |
+|---|---:|---:|---:|---:|
+| First Class | 9,602 | 9,602 | 100.0000 | 26.6367 |
+| Second Class | 12,256 | 9,803 | 79.9853 | 27.1943 |
+| Same Day | 3,407 | 1,648 | 48.3710 | 4.5717 |
+| Standard Class | 37,632 | 14,995 | 39.8464 | 41.5973 |
+| Total | 62,897 | 36,048 | 57.3127 | 100.0000 |
+
+First Class has the highest observed late fulfillment
+rate.
+
+Standard Class contributes the largest absolute
+late-order volume despite having the lowest mode-level
+late fulfillment rate.
+
+The eligible-order-weighted overall late rate is
+57.3127%.
+
+The unweighted arithmetic mean of the four mode rates
+is 67.0507%.
+
+The unweighted mean does not represent the overall
+business late fulfillment rate.
+
+### 19.4 Shipping Mode Delay Severity
+
+| Shipping mode | Positive delay days | Average late delay | Delay contribution (%) | Severe late orders |
+|---|---:|---:|---:|---:|
+| Second Class | 24,548 | 2.5041 | 42.0847 | 4,908 |
+| Standard Class | 22,532 | 1.5026 | 38.6285 | 0 |
+| First Class | 9,602 | 1.0000 | 16.4615 | 0 |
+| Same Day | 1,648 | 1.0000 | 2.8253 | 0 |
+| Total | 58,330 | 1.6181 | 100.0000 | 4,908 |
+
+Second Class contributes the largest accumulated
+positive delay-day total and has the highest average
+delay among late orders.
+
+Second Class and Standard Class together contribute
+approximately 80.71% of positive delay days.
+
+All 4,908 observed severe late orders belong to
+Second Class.
+
+Approximately 50.07% of Second Class late orders
+are three or four calendar days late.
+
+Standard Class demonstrates the limitations of using
+signed duration differences alone.
+
+Its accumulated positive delay days total 22,532,
+while absolute early-duration differences total 22,737.
+
+The resulting net signed difference is -205 days,
+despite 14,995 late orders.
+
+Positive delay measures are therefore retained
+alongside signed averages.
+
+### 19.5 Market Fulfillment Performance
+
+| Market | Eligible orders | Late orders | Late rate (%) | Positive delay days |
+|---|---:|---:|---:|---:|
+| Europe | 17,763 | 10,199 | 57.4171 | 16,533 |
+| Pacific Asia | 16,853 | 9,720 | 57.6752 | 15,771 |
+| LATAM | 16,414 | 9,339 | 56.8966 | 15,084 |
+| USCA | 8,178 | 4,704 | 57.5202 | 7,598 |
+| Africa | 3,689 | 2,086 | 56.5465 | 3,344 |
+
+The difference between the highest and lowest observed
+market late fulfillment rates is approximately
+1.13 percentage points.
+
+Europe has the highest late-order volume,
+accumulated positive delay days, and severe-delay
+count among the five markets.
+
+Europe, Pacific Asia, and LATAM together account for
+47,388 positive delay days, approximately 81.24%
+of the overall positive delay total.
+
+These market-level differences do not establish
+geographical causation.
+
+### 19.6 Regional Fulfillment Performance
+
+Regional analysis preserves the composite grouping of
+market and order region.
+
+| Investigation perspective | Leading region | Observed result |
+|---|---|---:|
+| Highest late rate | Central Africa | 60.0375% |
+| Lowest late rate | Canada | 52.5773% |
+| Highest late-order volume | Western Europe | 5,585 |
+| Highest positive delay days | Western Europe | 9,093 |
+| Highest average late delay | Central Asia | 1.7353 days |
+| Highest severe-delay count | Western Europe | 783 |
+
+Western Europe and Central America together account for:
+
+- 10,741 late orders.
+- 17,405 positive delay days.
+- 1,466 severe late orders.
+
+Their combined contribution represents approximately
+29.84% of accumulated positive delay days.
+
+Population sizes are considered alongside relative
+rates when identifying investigation priorities.
+
+### 19.7 Region-Shipping Mode Performance Matrix
+
+The multidimensional analysis includes all 92 observed
+combinations of 23 regions and four shipping modes.
+
+The complete grouping preserves:
+
+- Market.
+- Order region.
+- Shipping mode key.
+- Shipping mode label.
+
+All 23 regions contain eligible First Class orders
+and exhibit a First Class late fulfillment rate of 100%.
+
+All severe late orders remain concentrated in
+Second Class across the observed regions.
+
+Western Europe and Central America account for
+1,466 severe late orders, representing approximately
+29.87% of the overall severe-delay population.
+
+| Region | Shipping mode | Positive delay days |
+|---|---|---:|
+| Western Europe | Second Class | 3,849 |
+| Western Europe | Standard Class | 3,479 |
+| Central America | Second Class | 3,453 |
+| Central America | Standard Class | 3,243 |
+| Combined | | 14,024 |
+
+These four combinations contribute approximately
+24.04% of overall positive delay days.
+
+The heatmap uses a fixed 0-100% late-rate scale and
+includes eligible-order denominators.
+
+A separate aligned panel presents absolute severe
+late-order counts.
+
+Undefined rates are not treated as zero rates.
+
+Small subgroup populations require careful
+interpretation.
+
+### 19.8 Cancellation and Eligibility Analysis
+
+| Fulfillment classification | Orders |
+|---|---:|
+| Eligible | 62,897 |
+| Consistent cancelled | 2,855 |
+| Unknown outcome | 0 |
+| Conflicting outcome | 0 |
+| Total | 65,752 |
+
+Overall cancellation rate: 4.3421%.
+
+Overall eligibility rate: 95.6579%.
+
+The source cancellation flag and the consistent
+cancelled classification agree in the observed snapshot.
+
+These measures remain conceptually distinct under
+the established KPI contract.
+
+| Shipping mode | Cancelled orders | Cancellation rate (%) | Cancellation contribution (%) |
+|---|---:|---:|---:|
+| Standard Class | 1,692 | 4.3027 | 59.2644 |
+| Second Class | 522 | 4.0851 | 18.2837 |
+| First Class | 477 | 4.7326 | 16.7075 |
+| Same Day | 164 | 4.5926 | 5.7443 |
+
+First Class has the highest mode-level cancellation rate.
+
+Standard Class contributes approximately 59.26%
+of all cancelled orders.
+
+USCA has the highest market-level cancellation rate
+at 4.6742%.
+
+Europe has the highest market-level cancellation
+volume with 798 orders.
+
+Canada has the highest observed regional cancellation
+rate at 5.8252%, based on 18 cancellations among
+309 recorded orders.
+
+Western Europe has the highest regional cancellation
+volume with 447 orders.
+
+### 19.9 Commercial Cancellation Association
+
+Commercial item records associated with cancelled
+orders are identified through parent-order membership.
+
+| Measure | Count | Share of corresponding population (%) |
+|---|---:|---:|
+| Cancelled parent orders | 2,855 | 4.3421 |
+| Associated commercial items | 7,754 | 4.2954 |
+| Associated recorded units | 16,488 | 4.2929 |
+
+The parent-order membership filter preserves the
+commercial order-item analytical grain.
+
+These commercial observations remain part of the
+original analytical population.
+
+They do not establish lost revenue, confirmed refunds,
+recognized financial losses, or recoverable sales.
+
+### 19.10 Operational Investigation Priorities
+
+The observed evidence supports the following
+investigation priorities:
+
+1. Investigate First Class schedule definitions,
+   observed shipping durations, and the geographically
+   widespread late fulfillment pattern.
+
+2. Investigate Second Class delay severity,
+   particularly three-day and four-day delays.
+
+3. Evaluate Standard Class operational volume and
+   cancellation concentration.
+
+4. Prioritize Western Europe and Central America
+   for detailed high-volume delay investigations.
+
+5. Investigate the four leading region-mode
+   combinations contributing to accumulated delays.
+
+6. Review source data generation and business
+   definitions before attributing the observed
+   patterns to operational processes.
+
+These recommendations are descriptive investigation
+priorities rather than confirmed root causes,
+forecasted improvements, or quantified cost savings.
+
+### 19.11 Figure Inventory
+
+| Figure | Filename |
+|---|---|
+| 08 | 08_shipping_mode_performance.png |
+| 09 | 09_shipping_mode_delay_severity.png |
+| 10 | 10_market_fulfillment_performance.png |
+| 11 | 11_regional_fulfillment_performance.png |
+| 12 | 12_region_mode_performance_heatmap.png |
+| 13 | 13_cancellation_performance.png |
+
+All figures are stored under reports/eda/figures/.
+
+The six additional figures use aggregate analytical
+information without displaying individual order
+or item identifiers.
+
+All 13 EDA figure files passed image-readability
+validation.
+
+Previously committed figures showed no tracked
+content modifications following notebook regeneration.
+
+### 19.12 Analytical Validation Evidence
+
+| Validation | Actual result |
+|---|---|
+| Shipping mode KPI comparisons | 76 of 76 passed |
+| Market KPI comparisons | 95 of 95 passed |
+| Regional KPI comparisons | 437 of 437 passed |
+| Region-mode KPI comparisons | 1,748 of 1,748 passed |
+| Cancellation group instances | 124 |
+| Cancellation reference comparisons | 868 of 868 passed |
+| Delay severity reconciliation | Passed |
+| Regional-to-market rollup | Passed |
+| Region-mode-to-region rollup | Passed |
+| Region-mode-to-shipping-mode rollup | Passed |
+| Weighted rate reconstruction | Passed |
+| Weighted average reconstruction | Passed |
+| Eligibility population partition | Passed |
+| Commercial cancelled-order coverage | Passed |
+| Saved logistics checkpoints | 5 of 5 passed |
+| Notebook cells | 30 |
+| Markdown cells | 15 |
+| Code cells | 15 |
+| Sequential execution counts | 1 through 15 |
+| Notebook error outputs | 0 |
+| Figure inventory and readability | 13 of 13 passed |
+
+The cancellation comparisons use previously
+SQL-reconciled dimensional reference tables.
+
+These downstream checks overlap with the established
+Phase 6.3 reconciliation coverage and should not be
+counted as additional unique business KPI contracts.
+
+### 19.13 Regenerated Reconciliation Report Audit
+
+The clean notebook execution regenerated
+reports/eda/kpi_reconciliation.csv.
+
+The regenerated report was compared against the
+previously committed version.
+
+| Audit measure | Actual result |
+|---|---:|
+| Previous report rows | 4,853 |
+| Current report rows | 4,853 |
+| Report columns | 10 |
+| Changed rows | 444 |
+| Changed SQL values | 444 |
+| Changed absolute-difference fields | 441 |
+| Changed Python values | 0 |
+| Changed tolerance fields | 0 |
+| Changed validation statuses | 0 |
+| Accepted financial field changes | 885 |
+| Unexpected changed fields | 0 |
+| Maximum observed numerical change | 0.00000230 |
+| Allowed absolute financial tolerance | 0.0001 |
+
+Report schema, comparison key coverage, scope
+inventories, and validation statuses remained unchanged.
+
+All observed numerical changes were restricted to
+commercial financial measures and their corresponding
+absolute-difference fields.
+
+The maximum observed numerical change represented
+2.3% of the established absolute financial tolerance.
+
+The observed pattern is consistent with floating-point
+aggregation-order variation.
+
+The exact PostgreSQL execution mechanism was not
+independently established.
+
+The regenerated report is retained to maintain
+consistency with the latest notebook execution.
+
+### 19.14 Limitations
+
+Shipping durations describe recorded calendar-day
+differences rather than confirmed final customer
+receipt times.
+
+Accumulated positive delay days do not represent
+operational downtime or quantified financial cost.
+
+The severe-delay threshold is exploratory and does
+not establish an official business SLA.
+
+Commercial cancellation associations do not establish
+recognized revenue adjustments or financial losses.
+
+The analysis remains descriptive and does not
+establish causation or future performance.
+
+### 19.15 Next Implementation Milestone
+
+The next milestone is Phase 6.6:
+Commercial Intelligence Analysis.
+
+Subsequent analysis will examine recorded sales,
+discounts, net amounts, profitability, product and
+category concentration, and commercial loss patterns.
+
+All subsequent analytical work remains conditional
+on successful SQL-Python KPI reconciliation.

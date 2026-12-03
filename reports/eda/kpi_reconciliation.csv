@@ -26,10 +26,10 @@ historical_overall,reference_batch_173,,logistics,total_shipping_days_difference
 historical_overall,reference_batch_173,,logistics,unknown_outcome_orders,0,0,0,0,PASS
 live_filter,S01_all_history,,commercial,total_order_items,180519,180519,0,0,PASS
 live_filter,S01_all_history,,commercial,total_quantity,384079,384079,0,0,PASS
-live_filter,S01_all_history,,commercial,total_recorded_discount_amount,3730378.402592499,3730378.402592569,7.0E-8,0.0001,PASS
-live_filter,S01_all_history,,commercial,total_recorded_item_profit,3966902.97405026,3966902.974050357,9.7E-8,0.0001,PASS
-live_filter,S01_all_history,,commercial,total_recorded_line_sales,36784735.01338116,36784735.01337984,0.00000132,0.0001,PASS
-live_filter,S01_all_history,,commercial,total_recorded_net_amount,33054402.38021028,33054402.380216613,0.000006333,0.0001,PASS
+live_filter,S01_all_history,,commercial,total_recorded_discount_amount,3730378.402592451,3730378.402592569,1.18E-7,0.0001,PASS
+live_filter,S01_all_history,,commercial,total_recorded_item_profit,3966902.9740502257,3966902.974050357,1.313E-7,0.0001,PASS
+live_filter,S01_all_history,,commercial,total_recorded_line_sales,36784735.01337886,36784735.01337984,9.8E-7,0.0001,PASS
+live_filter,S01_all_history,,commercial,total_recorded_net_amount,33054402.38021183,33054402.380216613,0.000004783,0.0001,PASS
 live_filter,S01_all_history,,logistics,avg_actual_shipping_days,3.501518,3.501518,0.000000,0,PASS
 live_filter,S01_all_history,,logistics,avg_scheduled_shipping_days,2.935625,2.935625,0.000000,0,PASS
 live_filter,S01_all_history,,logistics,avg_shipping_days_difference,0.565893,0.565893,0.000000,0,PASS
@@ -101,10 +101,10 @@ live_filter,S03_shipping_month_2018_02,,logistics,total_shipping_days_difference
 live_filter,S03_shipping_month_2018_02,,logistics,unknown_outcome_orders,0,0,0,0,PASS
 live_filter,S04_europe_standard_2017,,commercial,total_order_items,12704,12704,0,0,PASS
 live_filter,S04_europe_standard_2017,,commercial,total_quantity,24634,24634,0,0,PASS
-live_filter,S04_europe_standard_2017,,commercial,total_recorded_discount_amount,319872.92019933206,319872.920199333,9.4E-10,0.0001,PASS
-live_filter,S04_europe_standard_2017,,commercial,total_recorded_item_profit,335386.03046655963,335386.030466559,6.3E-10,0.0001,PASS
-live_filter,S04_europe_standard_2017,,commercial,total_recorded_line_sales,3119744.76954777,3119744.7695478,3E-8,0.0001,PASS
-live_filter,S04_europe_standard_2017,,commercial,total_recorded_net_amount,2799875.0109850066,2799875.010985071,6.44E-8,0.0001,PASS
+live_filter,S04_europe_standard_2017,,commercial,total_recorded_discount_amount,319872.920199332,319872.920199333,1E-9,0.0001,PASS
+live_filter,S04_europe_standard_2017,,commercial,total_recorded_item_profit,335386.0304665598,335386.030466559,8E-10,0.0001,PASS
+live_filter,S04_europe_standard_2017,,commercial,total_recorded_line_sales,3119744.7695477447,3119744.7695478,5.53E-8,0.0001,PASS
+live_filter,S04_europe_standard_2017,,commercial,total_recorded_net_amount,2799875.0109850173,2799875.010985071,5.37E-8,0.0001,PASS
 live_filter,S04_europe_standard_2017,,logistics,avg_actual_shipping_days,3.979345,3.979345,0.000000,0,PASS
 live_filter,S04_europe_standard_2017,,logistics,avg_scheduled_shipping_days,4.000000,4.000000,0.000000,0,PASS
 live_filter,S04_europe_standard_2017,,logistics,avg_shipping_days_difference,-0.020655,-0.020655,0.000000,0,PASS
@@ -126,10 +126,10 @@ live_filter,S04_europe_standard_2017,,logistics,total_shipping_days_difference,-
 live_filter,S04_europe_standard_2017,,logistics,unknown_outcome_orders,0,0,0,0,PASS
 live_filter,S05_cancelled_orders,,commercial,total_order_items,7754,7754,0,0,PASS
 live_filter,S05_cancelled_orders,,commercial,total_quantity,16488,16488,0,0,PASS
-live_filter,S05_cancelled_orders,,commercial,total_recorded_discount_amount,160570.0801494857,160570.080149486,3E-10,0.0001,PASS
-live_filter,S05_cancelled_orders,,commercial,total_recorded_item_profit,160482.340181226,160482.340181226,0E-9,0.0001,PASS
-live_filter,S05_cancelled_orders,,commercial,total_recorded_line_sales,1570305.359901513,1570305.35990155,3.7E-8,0.0001,PASS
-live_filter,S05_cancelled_orders,,commercial,total_recorded_net_amount,1409737.3042725534,1409737.3042725709,1.75E-8,0.0001,PASS
+live_filter,S05_cancelled_orders,,commercial,total_recorded_discount_amount,160570.08014948585,160570.080149486,1.5E-10,0.0001,PASS
+live_filter,S05_cancelled_orders,,commercial,total_recorded_item_profit,160482.34018122606,160482.340181226,6E-11,0.0001,PASS
+live_filter,S05_cancelled_orders,,commercial,total_recorded_line_sales,1570305.3599015367,1570305.35990155,1.33E-8,0.0001,PASS
+live_filter,S05_cancelled_orders,,commercial,total_recorded_net_amount,1409737.3042725616,1409737.3042725709,9.3E-9,0.0001,PASS
 live_filter,S05_cancelled_orders,,logistics,avg_actual_shipping_days,NULL,NULL,NULL,0,PASS
 live_filter,S05_cancelled_orders,,logistics,avg_scheduled_shipping_days,NULL,NULL,NULL,0,PASS
 live_filter,S05_cancelled_orders,,logistics,avg_shipping_days_difference,NULL,NULL,NULL,0,PASS
@@ -201,100 +201,100 @@ live_filter,S07_empty_population,,logistics,total_shipping_days_difference,NULL,
 live_filter,S07_empty_population,,logistics,unknown_outcome_orders,0,0,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_order_items,111,111,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_quantity,111,111,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_recorded_discount_amount,6081.719999495001,6081.719999495,1E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_recorded_item_profit,332.31009052700097,332.3100905269999,1.07E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_recorded_discount_amount,6081.7199994950015,6081.719999495,1.5E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_recorded_item_profit,332.3100905269994,332.3100905269999,5E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_recorded_line_sales,54895.52953639999,54895.529536400005,1.5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[10, ""Strength Training""]",commercial,total_recorded_net_amount,48813.839533499995,48813.8395335,5E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_order_items,309,309,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_quantity,856,856,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_recorded_discount_amount,3850.1599987379986,3850.159998738,1.4E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_recorded_item_profit,5258.390016191999,5258.390016192,1E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_recorded_discount_amount,3850.159998737999,3850.159998738,1E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_recorded_item_profit,5258.390016191998,5258.390016192,2E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_recorded_line_sales,35601.440543580014,35601.44054358,1.4E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_recorded_net_amount,31751.360046089998,31751.36004609,2E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[11, ""Fitness Accessories""]",commercial,total_recorded_net_amount,31751.360046089994,31751.36004609,6E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_order_items,423,423,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_quantity,1265,1265,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_discount_amount,8918.789982827999,8918.789982828,1E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_item_profit,8641.370006251,8641.370006251,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_line_sales,85205.41108689991,85205.4110869,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_net_amount,76286.71994105997,76286.71994106,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_discount_amount,8918.789982827997,8918.789982828,3E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_item_profit,8641.370006251002,8641.370006251,2E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_line_sales,85205.41108689994,85205.4110869,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[12, ""Boxing & MMA""]",commercial,total_recorded_net_amount,76286.71994105999,76286.71994106,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_order_items,1127,1127,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_quantity,3375,3375,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_discount_amount,11508.870102791003,11508.870102791,3E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_item_profit,12264.900046570006,12264.90004657,6E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_line_sales,115355.24992873985,115355.24992874,1.5E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_net_amount,103846.60039784995,103846.60039785,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_discount_amount,11508.87010279101,11508.870102791,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_item_profit,12264.900046570001,12264.90004657,1E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_line_sales,115355.24992873994,115355.24992874,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[13, ""Electronics""]",commercial,total_recorded_net_amount,103846.60039784998,103846.60039785,2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_order_items,68,68,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_quantity,206,206,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_recorded_discount_amount,2078.37000274,2078.37000274,0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_recorded_item_profit,714.4299797090001,714.429979709,1E-13,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_recorded_line_sales,20597.939964179997,20597.93996418,3E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_recorded_net_amount,18519.609931679995,18519.60993168,5E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_recorded_item_profit,714.4299797090002,714.429979709,2E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_recorded_line_sales,20597.939964179994,20597.93996418,6E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[16, ""As Seen on  TV!""]",commercial,total_recorded_net_amount,18519.609931679992,18519.60993168,8E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_order_items,24551,24551,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_quantity,73734,73734,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_discount_amount,449091.67464119743,449091.6746412,2.57E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_item_profit,494636.9197905643,494636.919790561,3.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_line_sales,4431942.783185118,4431942.78318506,5.8E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_net_amount,3982856.502617021,3982856.502617,2.1E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_discount_amount,449091.6746411975,449091.6746412,2.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_item_profit,494636.91979056434,494636.919790561,3.34E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_line_sales,4431942.783185139,4431942.78318506,7.9E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[17, ""Cleats""]",commercial,total_recorded_net_amount,3982856.502617041,3982856.502617,4.1E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_order_items,22246,22246,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_quantity,22246,22246,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_discount_amount,293263.0991167318,293263.099116729,2.8E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_item_profit,311902.8202135771,311902.820213578,9E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_line_sales,2891757.6623531934,2891757.6623529997,1.937E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_net_amount,2598494.4207051005,2598494.42070502,8.05E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_discount_amount,293263.09911673144,293263.099116729,2.44E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_item_profit,311902.82021357736,311902.820213578,6.4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_line_sales,2891757.6623530556,2891757.6623529997,5.59E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[18, ""Men's Footwear""]",commercial,total_recorded_net_amount,2598494.4207050856,2598494.42070502,6.56E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_order_items,138,138,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_quantity,295,295,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_recorded_discount_amount,2567.120006182,2567.120006182,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_recorded_item_profit,3901.949953447,3901.949953447,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_recorded_line_sales,26477.04983730001,26477.0498373,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_recorded_discount_amount,2567.1200061819995,2567.120006182,5E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_recorded_item_profit,3901.9499534469996,3901.949953447,4E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_recorded_line_sales,26477.049837300012,26477.0498373,1.2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[2, ""Soccer""]",commercial,total_recorded_net_amount,23909.949736550006,23909.94973655,6E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[24, ""Women's Apparel""]",commercial,total_order_items,21035,21035,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[24, ""Women's Apparel""]",commercial,total_quantity,62956,62956,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[24, ""Women's Apparel""]",commercial,total_recorded_discount_amount,319091.5,319091.5,0.0,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[24, ""Women's Apparel""]",commercial,total_recorded_item_profit,350421.02956735186,350421.02956735,1.86E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[24, ""Women's Apparel""]",commercial,total_recorded_item_profit,350421.0295673528,350421.02956735,2.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[24, ""Women's Apparel""]",commercial,total_recorded_line_sales,3147800.0,3147800.0,0.0,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[24, ""Women's Apparel""]",commercial,total_recorded_net_amount,2828708.5,2828708.5,0.0,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_order_items,1201,1201,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_quantity,3615,3615,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_recorded_discount_amount,15499.560032588008,15499.560032588,8E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_recorded_discount_amount,15499.560032588004,15499.560032588,4E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_recorded_item_profit,17288.569972693003,17288.569972693,3E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_recorded_line_sales,151706.2006334,151706.2006334,0E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_recorded_net_amount,136206.83021775997,136206.83021776,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[26, ""Girls' Apparel""]",commercial,total_recorded_net_amount,136206.83021776003,136206.83021776,3E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_order_items,10984,10984,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_quantity,32726,32726,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_recorded_discount_amount,132338.73121614737,132338.731216148,6.3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_recorded_item_profit,129813.96031482168,129813.960314822,3.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_recorded_line_sales,1309522.0414546735,1309522.04145468,6.5E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_recorded_net_amount,1177185.6271800706,1177185.6271800501,2.05E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_recorded_item_profit,129813.96031482186,129813.960314822,1.4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_recorded_line_sales,1309522.04145467,1309522.04145468,1E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[29, ""Shop By Sport""]",commercial,total_recorded_net_amount,1177185.6271800688,1177185.6271800501,1.87E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_order_items,632,632,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_quantity,1785,1785,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_recorded_discount_amount,9689.990069985999,9689.990069985999,0E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_recorded_discount_amount,9689.990069986,9689.990069985999,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_recorded_item_profit,12762.130067433001,12762.130067433,1E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_recorded_line_sales,94057.15254253984,94057.15254254,1.6E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_recorded_net_amount,84367.27085248995,84367.27085249001,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_recorded_line_sales,94057.15254253996,94057.15254254,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[3, ""Baseball & Softball""]",commercial,total_recorded_net_amount,84367.27085248996,84367.27085249001,5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_order_items,283,283,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_quantity,420,420,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_recorded_discount_amount,4653.019990649,4653.019990649,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_recorded_discount_amount,4653.019990648999,4653.019990649,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_recorded_item_profit,5517.989977265999,5517.989977266,1E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_recorded_line_sales,47035.800517719974,47035.80051772,2.6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_recorded_net_amount,42382.78980129,42382.78980129,0E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_recorded_line_sales,47035.80051771998,47035.80051772,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[30, ""Men's Golf Clubs""]",commercial,total_recorded_net_amount,42382.78980128998,42382.78980129,2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_order_items,181,181,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_quantity,403,403,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_recorded_discount_amount,4561.599992012,4561.599992012,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_recorded_item_profit,5028.639929453,5028.639929453,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_recorded_discount_amount,4561.599992011999,4561.599992012,1E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_recorded_item_profit,5028.639929453002,5028.639929453,2E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_recorded_line_sales,44545.970131599985,44545.9701316,1.5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[31, ""Women's Golf Clubs""]",commercial,total_recorded_net_amount,39984.38980096999,39984.38980097,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[32, ""Golf Apparel""]",commercial,total_order_items,441,441,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[32, ""Golf Apparel""]",commercial,total_quantity,1025,1025,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[32, ""Golf Apparel""]",commercial,total_recorded_discount_amount,3522.3699962870005,3522.369996287,5E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[32, ""Golf Apparel""]",commercial,total_recorded_item_profit,3496.3099828969985,3496.309982897,1.5E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[32, ""Golf Apparel""]",commercial,total_recorded_line_sales,34969.75003880996,34969.75003881,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[32, ""Golf Apparel""]",commercial,total_recorded_line_sales,34969.75003880995,34969.75003881,5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[32, ""Golf Apparel""]",commercial,total_recorded_net_amount,31447.439710199964,31447.4397102,3.6E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[33, ""Golf Shoes""]",commercial,total_order_items,524,524,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[33, ""Golf Shoes""]",commercial,total_quantity,1444,1444,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[33, ""Golf Shoes""]",commercial,total_recorded_discount_amount,11491.620005335,11491.620005335,0E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[33, ""Golf Shoes""]",commercial,total_recorded_item_profit,12406.070142829001,12406.070142829,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[33, ""Golf Shoes""]",commercial,total_recorded_line_sales,107998.0,107998.0,0.0,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[33, ""Golf Shoes""]",commercial,total_recorded_net_amount,96506.46998980001,96506.4699898,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[33, ""Golf Shoes""]",commercial,total_recorded_net_amount,96506.46998980003,96506.4699898,3E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[34, ""Golf Bags & Carts""]",commercial,total_order_items,61,61,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[34, ""Golf Bags & Carts""]",commercial,total_quantity,61,61,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[34, ""Golf Bags & Carts""]",commercial,total_recorded_discount_amount,965.6000041899999,965.60000419,1E-13,0.0001,PASS
@@ -303,28 +303,28 @@ live_grouped,mart.vw_commercial_kpi_category,"[34, ""Golf Bags & Carts""]",comme
 live_grouped,mart.vw_commercial_kpi_category,"[34, ""Golf Bags & Carts""]",commercial,total_recorded_net_amount,9403.7900006,9403.7900006,0E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_order_items,1070,1070,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_quantity,2961,2961,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_recorded_discount_amount,11908.190029826,11908.190029826,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_recorded_discount_amount,11908.190029825999,11908.190029826,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_recorded_item_profit,12975.49007811798,12975.490078118,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_recorded_line_sales,116695.39042290632,116695.390422906,3.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_recorded_net_amount,104787.40032052119,104787.400320521,1.9E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_recorded_line_sales,116695.39042290644,116695.390422906,4.4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[35, ""Golf Gloves""]",commercial,total_recorded_net_amount,104787.40032052131,104787.400320521,3.1E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_order_items,1475,1475,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_quantity,4384,4384,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_recorded_discount_amount,7757.239973462006,7757.239973462,6E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_recorded_discount_amount,7757.2399734620085,7757.239973462,8.5E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_recorded_item_profit,8342.670023919005,8342.670023919,5E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_recorded_line_sales,77098.15904222989,77098.15904223,1.1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_recorded_net_amount,69341.24954265999,69341.24954266,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_recorded_line_sales,77098.15904222992,77098.15904223,8E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[36, ""Golf Balls""]",commercial,total_recorded_net_amount,69341.24954266002,69341.24954266,2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_order_items,2029,2029,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_quantity,6061,6061,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_recorded_discount_amount,26199.160145589056,26199.160145589,5.6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_recorded_item_profit,28626.479871077005,28626.479871077,5E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_recorded_line_sales,255679.3932591501,255679.39325915,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_recorded_net_amount,229480.6603993501,229480.66039935,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_recorded_item_profit,28626.479871076994,28626.479871077,6E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_recorded_line_sales,255679.39325915018,255679.39325915,1.8E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[37, ""Electronics""]",commercial,total_recorded_net_amount,229480.66039934993,229480.66039935,7E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_order_items,384,384,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_quantity,645,645,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_recorded_discount_amount,9324.029995577002,9324.029995577,2E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_recorded_item_profit,9045.839895538,9045.839895538,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_recorded_line_sales,98797.57923372998,98797.57923373,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_recorded_net_amount,89473.69946238,89473.69946238,0E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_recorded_item_profit,9045.839895538002,9045.839895538,2E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_recorded_line_sales,98797.57923373001,98797.57923373,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[38, ""Kids' Golf Clubs""]",commercial,total_recorded_net_amount,89473.69946238001,89473.69946238,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[4, ""Basketball""]",commercial,total_order_items,67,67,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[4, ""Basketball""]",commercial,total_quantity,67,67,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[4, ""Basketball""]",commercial,total_recorded_discount_amount,2394.0,2394.0,0.0,0.0001,PASS
@@ -333,88 +333,88 @@ live_grouped,mart.vw_commercial_kpi_category,"[4, ""Basketball""]",commercial,to
 live_grouped,mart.vw_commercial_kpi_category,"[4, ""Basketball""]",commercial,total_recorded_net_amount,24705.329618799995,24705.329618800002,7E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_order_items,1780,1780,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_quantity,5349,5349,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_discount_amount,13959.31990617501,13959.319906175,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_item_profit,16643.52007394901,16643.520073949,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_line_sales,133671.50882500995,133671.50882501,5E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_net_amount,119712.5494853599,119712.54948536,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_discount_amount,13959.319906175015,13959.319906175,1.5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_item_profit,16643.520073949,16643.520073949,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_line_sales,133671.50882500998,133671.50882501,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[40, ""Accessories""]",commercial,total_recorded_net_amount,119712.54948535986,119712.54948536,1.4E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_order_items,974,974,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_quantity,2822,2822,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_discount_amount,7054.460004248005,7054.460004248,5E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_item_profit,7915.369984928001,7915.369984928,1E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_line_sales,68721.77975241009,68721.77975241,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_net_amount,61667.54046301999,61667.54046302,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_discount_amount,7054.460004248,7054.460004248,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_item_profit,7915.369984928004,7915.369984928,4E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_line_sales,68721.7797524101,68721.77975241,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[41, ""Trade-In""]",commercial,total_recorded_net_amount,61667.540463019985,61667.54046302,1.5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_order_items,13729,13729,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_quantity,13729,13729,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_recorded_discount_amount,417649.5,417649.5,0.0,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_recorded_item_profit,427455.56810573116,427455.568105731,1.6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_recorded_item_profit,427455.568105731,427455.568105731,0E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_recorded_line_sales,4118425.5710189734,4118425.571019,2.66E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_recorded_net_amount,3700783.6284583714,3700783.6284585,1.286E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[43, ""Camping & Hiking""]",commercial,total_recorded_net_amount,3700783.62845839,3700783.6284585,1.1E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_order_items,440,440,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_quantity,1239,1239,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_recorded_discount_amount,5969.609996488998,5969.609996489,2E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_recorded_item_profit,5979.999945298998,5979.999945299,2E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_recorded_line_sales,56848.42007215998,56848.42007216,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_recorded_discount_amount,5969.609996488999,5969.609996489,1E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_recorded_item_profit,5979.999945298997,5979.999945299,3E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_recorded_line_sales,56848.42007215999,56848.42007216,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[44, ""Hunting & Shooting""]",commercial,total_recorded_net_amount,50878.910079899986,50878.9100799,1.4E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_order_items,17325,17325,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_quantity,17325,17325,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_recorded_discount_amount,702728.0,702728.0,0.0,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_recorded_item_profit,756220.7671895016,756220.767189502,4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_recorded_line_sales,6929653.69057469,6929653.690575,3.1E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_recorded_net_amount,6226935.290565259,6226935.290565399,1.40E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_recorded_item_profit,756220.7671895032,756220.767189502,1.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_recorded_line_sales,6929653.690574884,6929653.690575,1.16E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[45, ""Fishing""]",commercial,total_recorded_net_amount,6226935.290565442,6226935.290565399,4.3E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_order_items,19298,19298,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_quantity,57803,57803,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_discount_amount,292550.629731359,292550.62973137,1.1E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_item_profit,318451.4305541948,318451.430554194,8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_line_sales,2888993.9135055393,2888993.9135055,3.93E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_net_amount,2596454.0161374714,2596454.01613738,9.14E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_discount_amount,292550.6297313581,292550.62973137,1.19E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_item_profit,318451.430554196,318451.430554194,2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_line_sales,2888993.913505518,2888993.9135055,1.8E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[46, ""Indoor/Outdoor Games""]",commercial,total_recorded_net_amount,2596454.016137466,2596454.01613738,8.6E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_order_items,15540,15540,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_quantity,15540,15540,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_recorded_discount_amount,315800.5,315800.5,0.0,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_recorded_item_profit,325146.9600375213,325146.96003752,1.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_recorded_line_sales,3113844.6848578425,3113844.684858,1.575E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_recorded_net_amount,2798044.184857958,2798044.184858,4.2E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_recorded_item_profit,325146.9600375212,325146.96003752,1.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_recorded_line_sales,3113844.684857877,3113844.684858,1.23E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[48, ""Water Sports""]",commercial,total_recorded_net_amount,2798044.1848579915,2798044.184858,8.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_order_items,343,343,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_quantity,1021,1021,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_recorded_discount_amount,4048.939966374,4048.939966374,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_recorded_item_profit,4364.289984192999,4364.289984193,1E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_recorded_item_profit,4364.289984193001,4364.289984193,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_recorded_line_sales,39464.789793489996,39464.78979349,4E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_recorded_net_amount,35415.92979093998,35415.92979094,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[5, ""Lacrosse""]",commercial,total_recorded_net_amount,35415.92979093999,35415.92979094,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_order_items,405,405,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_quantity,405,405,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_recorded_discount_amount,1283.9799928549996,1283.979992855,4E-13,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_recorded_item_profit,883.0100077940001,883.010007794,1E-13,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_recorded_line_sales,12587.399967599978,12587.3999676,2.2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_recorded_net_amount,11303.420032740007,11303.42003274,7E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_recorded_item_profit,883.0100077940003,883.010007794,3E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_recorded_line_sales,12587.39996759998,12587.3999676,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[59, ""Books""]",commercial,total_recorded_net_amount,11303.420032740003,11303.42003274,3E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_order_items,328,328,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_quantity,991,991,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_recorded_discount_amount,4507.390045555999,4507.390045556,1E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_recorded_item_profit,5747.979996385,5747.979996385,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_recorded_line_sales,44585.09062432001,44585.09062432,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_recorded_discount_amount,4507.390045556,4507.390045556,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_recorded_item_profit,5747.979996384999,5747.979996385,1E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_recorded_line_sales,44585.090624320015,44585.09062432,1.5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[6, ""Tennis & Racquet""]",commercial,total_recorded_net_amount,40077.81034646,40077.81034646,0E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_order_items,207,207,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_quantity,207,207,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_recorded_discount_amount,1272.159993012,1272.159993012,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_recorded_item_profit,1525.02999227,1525.02999227,0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_recorded_line_sales,12229.560378810009,12229.56037881,9E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_recorded_item_profit,1525.0299922700003,1525.02999227,3E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_recorded_line_sales,12229.560378809998,12229.56037881,2E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[60, ""Baby""]",commercial,total_recorded_net_amount,10957.400142759998,10957.40014276,2E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_order_items,271,271,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_quantity,271,271,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_recorded_discount_amount,309.5599985469999,309.559998547,1E-13,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_recorded_item_profit,383.8499996370001,383.849999637,1E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_recorded_discount_amount,309.55999854699996,309.559998547,4E-14,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_recorded_item_profit,383.849999637,383.849999637,0E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_recorded_line_sales,3059.589989160003,3059.5899891599997,3.3E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[61, ""CDs""]",commercial,total_recorded_net_amount,2750.029997935,2750.0299979349998,2E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_order_items,592,592,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_quantity,592,592,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_recorded_discount_amount,27111.00033587898,27111.000335878998,1.8E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_recorded_item_profit,30289.799945645012,30289.799945644998,1.4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_recorded_discount_amount,27111.000335878984,27111.000335878998,1.4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_recorded_item_profit,30289.799945644998,30289.799945644998,0E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_recorded_line_sales,267607.685032,267607.685032,0.000000,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_recorded_net_amount,240496.67901669993,240496.6790167,7E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[62, ""Cameras""]",commercial,total_recorded_net_amount,240496.6790166999,240496.6790167,1E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_order_items,652,652,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_quantity,652,652,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_discount_amount,23561.90958742301,23561.909587423,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_item_profit,27178.09959687301,27178.099596873,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_line_sales,232829.20397719988,232829.20397719997,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_net_amount,209268.38055540016,209268.38055539998,1.8E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_discount_amount,23561.90958742302,23561.909587423,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_item_profit,27178.099596872995,27178.099596873,5E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_line_sales,232829.20397719982,232829.20397719997,1.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[63, ""Children's Clothing""]",commercial,total_recorded_net_amount,209268.38055540007,209268.38055539998,9E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[64, ""Computers""]",commercial,total_order_items,442,442,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[64, ""Computers""]",commercial,total_quantity,442,442,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[64, ""Computers""]",commercial,total_recorded_discount_amount,67605.0,67605.0,0.0,0.0001,PASS
@@ -423,34 +423,34 @@ live_grouped,mart.vw_commercial_kpi_category,"[64, ""Computers""]",commercial,to
 live_grouped,mart.vw_commercial_kpi_category,"[64, ""Computers""]",commercial,total_recorded_net_amount,595395.0,595395.0,0.0,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[65, ""Consumer Electronics""]",commercial,total_order_items,431,431,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[65, ""Consumer Electronics""]",commercial,total_quantity,431,431,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[65, ""Consumer Electronics""]",commercial,total_recorded_discount_amount,11053.720142498007,11053.720142498,7E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[65, ""Consumer Electronics""]",commercial,total_recorded_discount_amount,11053.720142498001,11053.720142498,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[65, ""Consumer Electronics""]",commercial,total_recorded_item_profit,13223.399925574999,13223.399925575,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[65, ""Consumer Electronics""]",commercial,total_recorded_line_sales,108991.28211189962,108991.2821119,3.8E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[65, ""Consumer Electronics""]",commercial,total_recorded_net_amount,97937.55981530003,97937.5598153,3E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_order_items,484,484,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_quantity,484,484,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_discount_amount,22651.450000392,22651.450000392,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_item_profit,25531.17006045,25531.17006045,0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_line_sales,223356.32532400027,223356.325324,2.7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_net_amount,200704.87033330026,200704.8703333,2.6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_discount_amount,22651.450000392007,22651.450000392,7E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_item_profit,25531.170060450007,25531.17006045,7E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_line_sales,223356.32532400053,223356.325324,5.3E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[66, ""Crafts""]",commercial,total_recorded_net_amount,200704.8703333001,200704.8703333,1E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_order_items,483,483,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_quantity,483,483,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_recorded_discount_amount,8076.430008999997,8076.430009,3E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_recorded_discount_amount,8076.430008999998,8076.430009,2E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_recorded_item_profit,6655.430088234001,6655.430088233999,2E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_recorded_line_sales,79395.54236669972,79395.5423667,2.8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_recorded_net_amount,71319.37968640003,71319.3796864,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[67, ""DVDs""]",commercial,total_recorded_net_amount,71319.3796864,71319.3796864,0E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_order_items,484,484,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_quantity,484,484,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_recorded_discount_amount,26003.51957814799,26003.519578148,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_recorded_item_profit,33443.010106140995,33443.010106141,5E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_recorded_item_profit,33443.01010614098,33443.010106141,2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_recorded_line_sales,257768.72827640036,257768.72827639998,3.8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_recorded_net_amount,231765.46029159997,231765.4602916,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[68, ""Garden""]",commercial,total_recorded_net_amount,231765.4602915999,231765.4602916,1E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_order_items,362,362,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_quantity,362,362,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_recorded_discount_amount,10722.37000875001,10722.37000875,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_recorded_discount_amount,10722.370008750011,10722.37000875,1.1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_recorded_item_profit,9493.629974264,9493.629974264,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_recorded_line_sales,106080.48307700003,106080.483077,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_recorded_net_amount,95358.11028789995,95358.1102879,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_recorded_line_sales,106080.48307700001,106080.483077,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[69, ""Health and Beauty""]",commercial,total_recorded_net_amount,95358.11028789997,95358.1102879,3E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[7, ""Hockey""]",commercial,total_order_items,614,614,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[7, ""Hockey""]",commercial,total_quantity,1711,1711,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[7, ""Hockey""]",commercial,total_recorded_discount_amount,4742.460005642999,4742.460005643,1E-12,0.0001,PASS
@@ -459,22 +459,22 @@ live_grouped,mart.vw_commercial_kpi_category,"[7, ""Hockey""]",commercial,total_
 live_grouped,mart.vw_commercial_kpi_category,"[7, ""Hockey""]",commercial,total_recorded_net_amount,43618.36004757001,43618.36004757,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_order_items,208,208,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_quantity,208,208,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_recorded_discount_amount,4491.209982044001,4491.209982044,1E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_recorded_item_profit,2006.0399694159998,2006.039969416,2E-13,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_recorded_line_sales,43856.80126879998,43856.8012688,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_recorded_discount_amount,4491.209982044002,4491.209982044,2E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_recorded_item_profit,2006.039969416,2006.039969416,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_recorded_line_sales,43856.80126879999,43856.8012688,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[70, ""Men's Clothing""]",commercial,total_recorded_net_amount,39365.70999249999,39365.7099925,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_order_items,434,434,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_quantity,434,434,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_recorded_discount_amount,11435.050104522012,11435.050104522,1.2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_recorded_item_profit,14436.31992285,14436.31992285,0E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_recorded_item_profit,14436.319922849998,14436.31992285,2E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_recorded_line_sales,113122.09735259974,113122.09735260002,2.8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_recorded_net_amount,101687.28986620005,101687.28986620001,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[71, ""Music""]",commercial,total_recorded_net_amount,101687.28986620007,101687.28986620001,6E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[72, ""Pet Supplies""]",commercial,total_order_items,492,492,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[72, ""Pet Supplies""]",commercial,total_quantity,492,492,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[72, ""Pet Supplies""]",commercial,total_recorded_discount_amount,4206.499968095997,4206.499968096,3E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[72, ""Pet Supplies""]",commercial,total_recorded_item_profit,3589.2599586139995,3589.259958614,5E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[72, ""Pet Supplies""]",commercial,total_recorded_line_sales,41524.800752760115,41524.80075276,1.15E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[72, ""Pet Supplies""]",commercial,total_recorded_net_amount,37318.29984652998,37318.29984653,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[72, ""Pet Supplies""]",commercial,total_recorded_net_amount,37318.29984652999,37318.29984653,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[73, ""Sporting Goods""]",commercial,total_order_items,357,357,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[73, ""Sporting Goods""]",commercial,total_quantity,357,357,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[73, ""Sporting Goods""]",commercial,total_recorded_discount_amount,11943.730130522,11943.730130522,0E-9,0.0001,PASS
@@ -484,363 +484,363 @@ live_grouped,mart.vw_commercial_kpi_category,"[73, ""Sporting Goods""]",commerci
 live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_order_items,529,529,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_quantity,529,529,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_recorded_discount_amount,619.26999905,619.26999905,0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_recorded_item_profit,900.7100003559999,900.710000356,1E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_recorded_item_profit,900.7100003560001,900.710000356,1E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_recorded_line_sales,6104.659978839987,6104.65997884,1.3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_recorded_net_amount,5485.679967799005,5485.679967799,5E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[74, ""Toys""]",commercial,total_recorded_net_amount,5485.679967799006,5485.679967799,6E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[75, ""Video Games""]",commercial,total_order_items,838,838,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[75, ""Video Games""]",commercial,total_quantity,838,838,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[75, ""Video Games""]",commercial,total_recorded_discount_amount,3392.6899897180033,3392.689989718,3.3E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[75, ""Video Games""]",commercial,total_recorded_discount_amount,3392.689989718003,3392.689989718,3E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[75, ""Video Games""]",commercial,total_recorded_item_profit,2717.5199967359986,2717.519996736,1.4E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[75, ""Video Games""]",commercial,total_recorded_line_sales,33310.5,33310.5,0.0,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[75, ""Video Games""]",commercial,total_recorded_net_amount,29919.19986882999,29919.19986883,1E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_order_items,650,650,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_quantity,650,650,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_recorded_discount_amount,14276.439729002008,14276.439729002,8E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_recorded_item_profit,19102.849930084,19102.849930084,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_recorded_discount_amount,14276.439729002,14276.439729002,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_recorded_item_profit,19102.849930084005,19102.849930084,5E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_recorded_line_sales,140283.00474499966,140283.00474499998,3.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_recorded_net_amount,126006.93032640003,126006.9303264,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[76, ""Women's Clothing""]",commercial,total_recorded_net_amount,126006.93032639995,126006.9303264,5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_order_items,12487,12487,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_quantity,37587,37587,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_discount_amount,374595.18808490253,374595.188084904,1.47E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_item_profit,383011.098484709,383011.098484708,1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_line_sales,3694843.1966300244,3694843.19662996,6.44E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_net_amount,3320250.698638985,3320250.69863897,1.5E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_discount_amount,374595.1880849023,374595.188084904,1.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_item_profit,383011.09848470875,383011.098484708,7.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_line_sales,3694843.196630027,3694843.19662996,6.7E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_category,"[9, ""Cardio Equipment""]",commercial,total_recorded_net_amount,3320250.698638998,3320250.69863897,2.8E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_order_items,93504,93504,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_quantity,199234,199234,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_discount_amount,1931535.701425428,1931535.7014254371,9.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_item_profit,2073487.6719135009,2073487.671913526,2.51E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_line_sales,19095790.155174516,19095790.15517331,0.000001206,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_net_amount,17164278.36598657,17164278.365986284,2.86E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_discount_amount,1931535.7014254332,1931535.7014254371,3.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_item_profit,2073487.6719134992,2073487.671913526,2.68E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_line_sales,19095790.155174572,19095790.15517331,0.000001262,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[130, ""Consumer""]",commercial,total_recorded_net_amount,17164278.365986966,17164278.365986284,6.82E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_order_items,54789,54789,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_quantity,116560,116560,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_discount_amount,1137770.7006239998,1137770.700623976,2.38E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_item_profit,1202574.961506608,1202574.961506601,7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_line_sales,11168406.842990251,11168406.84299083,5.79E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_net_amount,10030649.902760655,10030649.902761593,9.38E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_discount_amount,1137770.7006240005,1137770.700623976,2.45E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_item_profit,1202574.9615066044,1202574.961506601,3.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_line_sales,11168406.84299048,11168406.84299083,3.5E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[131, ""Corporate""]",commercial,total_recorded_net_amount,10030649.902760645,10030649.902761593,9.48E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_order_items,32226,32226,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_quantity,68285,68285,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_discount_amount,661072.0005431568,661072.000543156,8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_item_profit,690840.3406302305,690840.34063023,5E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_line_sales,6520538.015215667,6520538.015215706,3.9E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_net_amount,5859474.111468738,5859474.111468738,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_discount_amount,661072.0005431569,661072.000543156,9E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_item_profit,690840.3406302318,690840.34063023,1.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_line_sales,6520538.015215699,6520538.015215706,7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_customer_segment,"[132, ""Home Office""]",commercial,total_recorded_net_amount,5859474.1114688255,5859474.111468738,8.75E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_order_items,1465,1465,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_quantity,1465,1465,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_discount_amount,105769.72047837698,105769.720478377,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_item_profit,113170.01004234004,113170.01004234,4E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_line_sales,1039598.9671438949,1039598.9671439,5.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_net_amount,933829.2388320003,933829.2388320001,2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_discount_amount,105769.72047837688,105769.720478377,1.2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_item_profit,113170.01004233994,113170.01004234,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_line_sales,1039598.9671438943,1039598.9671439,5.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[10, ""Technology""]",commercial,total_recorded_net_amount,933829.2388320006,933829.2388320001,5E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[11, ""Pet Shop""]",commercial,total_order_items,492,492,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[11, ""Pet Shop""]",commercial,total_quantity,492,492,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[11, ""Pet Shop""]",commercial,total_recorded_discount_amount,4206.499968095997,4206.499968096,3E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[11, ""Pet Shop""]",commercial,total_recorded_item_profit,3589.2599586140004,3589.259958614,4E-13,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[11, ""Pet Shop""]",commercial,total_recorded_item_profit,3589.2599586139995,3589.259958614,5E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[11, ""Pet Shop""]",commercial,total_recorded_line_sales,41524.800752760115,41524.80075276,1.15E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[11, ""Pet Shop""]",commercial,total_recorded_net_amount,37318.299846529975,37318.29984653,2.5E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_order_items,362,362,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_quantity,362,362,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_recorded_discount_amount,10722.37000875001,10722.37000875,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_recorded_item_profit,9493.629974264,9493.629974264,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_recorded_item_profit,9493.629974263999,9493.629974264,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_recorded_line_sales,106080.48307700001,106080.483077,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_recorded_net_amount,95358.11028789997,95358.1102879,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[12, ""Health and Beauty""]",commercial,total_recorded_net_amount,95358.1102879,95358.1102879,0E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_order_items,2479,2479,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_quantity,6227,6227,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_discount_amount,39893.63022426302,39893.630224263,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_item_profit,46538.060136637956,46538.060136638,4.4E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_line_sales,397050.8918764517,397050.89187645,1.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_net_amount,357158.26190401125,357158.26190401,1.25E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_discount_amount,39893.63022426303,39893.630224263,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_item_profit,46538.060136637985,46538.060136638,1.5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_line_sales,397050.8918764515,397050.89187645,1.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[2, ""Fitness""]",commercial,total_recorded_net_amount,357158.26190401136,357158.26190401,1.36E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_order_items,14525,14525,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_quantity,43400,43400,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_discount_amount,407033.09817149397,407033.098171496,2.03E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_item_profit,410222.4986239581,410222.498623957,1.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_line_sales,4006498.7676898474,4006498.76768976,8.74E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_net_amount,3599468.828489176,3599468.82848915,2.6E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_discount_amount,407033.0981714938,407033.098171496,2.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_item_profit,410222.4986239582,410222.498623957,1.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_line_sales,4006498.7676898516,4006498.76768976,9.16E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[3, ""Footwear""]",commercial,total_recorded_net_amount,3599468.828489189,3599468.82848915,3.9E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_order_items,48998,48998,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_quantity,98181,98181,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_discount_amount,808607.9430498006,808607.943049802,1.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_item_profit,881882.9295532417,881882.929553232,9.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_line_sales,7976255.341231754,7976255.3412318695,1.155E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_net_amount,7167654.214672255,7167654.21467238,1.25E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_discount_amount,808607.9430498026,808607.943049802,6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_item_profit,881882.9295532426,881882.929553232,1.06E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_line_sales,7976255.341231837,7976255.3412318695,3.25E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[4, ""Apparel""]",commercial,total_recorded_net_amount,7167654.214672325,7167654.21467238,5.5E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_order_items,33220,33220,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_quantity,99297,99297,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_discount_amount,466929.791248736,466929.791248736,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_item_profit,497523.55985486973,497523.559854865,4.73E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_line_sales,4609028.242088032,4609028.24208808,4.8E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_net_amount,4142100.957397755,4142100.95739781,5.5E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_discount_amount,466929.7912487356,466929.791248736,4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_item_profit,497523.5598548698,497523.559854865,4.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_line_sales,4609028.242088033,4609028.24208808,4.7E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[5, ""Golf""]",commercial,total_recorded_net_amount,4142100.957397752,4142100.95739781,5.8E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_order_items,9686,9686,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_quantity,26059,26059,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_discount_amount,127400.12962149775,127400.129621498,2.5E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_item_profit,145251.46005859406,145251.460058594,6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_line_sales,1253351.4498354653,1253351.449835466,7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_net_amount,1125953.4392677587,1125953.439267751,7.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_discount_amount,127400.12962149818,127400.129621498,1.8E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_item_profit,145251.46005859377,145251.460058594,2.3E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_line_sales,1253351.449835467,1253351.449835466,1E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[6, ""Outdoors""]",commercial,total_recorded_net_amount,1125953.439267759,1125953.439267751,8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_order_items,66861,66861,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_quantity,106165,106165,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_discount_amount,1735317.5097269684,1735317.509726909,5.94E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_item_profit,1834155.4358326106,1834155.435832602,8.6E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_line_sales,17113870.940011088,17113870.9400085,0.000002588,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_net_amount,15378581.710067132,15378581.710066978,1.54E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_discount_amount,1735317.50972697,1735317.509726909,6.1E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_item_profit,1834155.4358326052,1834155.435832602,3.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_line_sales,17113870.940010916,17113870.9400085,0.000002416,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[7, ""Fan Shop""]",commercial,total_recorded_net_amount,15378581.71006608,15378581.710066978,8.98E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[8, ""Book Shop""]",commercial,total_order_items,405,405,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[8, ""Book Shop""]",commercial,total_quantity,405,405,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[8, ""Book Shop""]",commercial,total_recorded_discount_amount,1283.9799928549996,1283.979992855,4E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[8, ""Book Shop""]",commercial,total_recorded_item_profit,883.0100077940003,883.010007794,3E-13,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[8, ""Book Shop""]",commercial,total_recorded_line_sales,12587.39996759998,12587.3999676,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[8, ""Book Shop""]",commercial,total_recorded_net_amount,11303.420032740005,11303.42003274,5E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[8, ""Book Shop""]",commercial,total_recorded_net_amount,11303.420032740001,11303.42003274,1E-12,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_order_items,2026,2026,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_quantity,2026,2026,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_recorded_discount_amount,23213.730101787012,23213.730101787,1.2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_recorded_item_profit,24193.120007456993,24193.120007457,7E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_recorded_line_sales,228887.72970845943,228887.72970846,5.7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_recorded_net_amount,205675.8994193651,205675.899419365,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_recorded_item_profit,24193.120007456986,24193.120007457,1.4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_recorded_line_sales,228887.7297084594,228887.72970846,6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_department,"[9, ""Discs Shop""]",commercial,total_recorded_net_amount,205675.89941936522,205675.899419365,2.2E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_order_items,11614,11614,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_quantity,25603,25603,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_discount_amount,232776.3702467242,232776.370246725,8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_item_profit,252071.18007245124,252071.180072451,2.4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_line_sales,2294452.925203115,2294452.925203156,4.1E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_net_amount,2061679.3928503895,2061679.392850406,1.65E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_discount_amount,232776.37024672455,232776.370246725,4.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_item_profit,252071.18007245148,252071.180072451,4.8E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_line_sales,2294452.925203123,2294452.925203156,3.3E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Africa""]",commercial,total_recorded_net_amount,2061679.3928503934,2061679.392850406,1.26E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_order_items,50252,50252,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_quantity,105238,105238,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_discount_amount,1103210.7509051482,1103210.750905136,1.22E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_item_profit,1169442.960997909,1169442.960997907,2E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_line_sales,10872396.795654617,10872396.79565504,4.23E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_net_amount,9769198.3216693,9769198.321669752,4.52E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_discount_amount,1103210.7509051487,1103210.750905136,1.27E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_item_profit,1169442.9609979116,1169442.960997907,4.6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_line_sales,10872396.79565475,10872396.79565504,2.9E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Europe""]",commercial,total_recorded_net_amount,9769198.321669407,9769198.321669752,3.45E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_order_items,51594,51594,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_quantity,112942,112942,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_discount_amount,1041863.1508664468,1041863.150866426,2.08E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_item_profit,1123321.6114915488,1123321.611491542,6.8E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_line_sales,10277612.840941582,10277612.840942344,7.62E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_net_amount,9235762.09184052,9235762.09184122,7.0E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_discount_amount,1041863.1508664472,1041863.150866426,2.12E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_item_profit,1123321.611491548,1123321.611491542,6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_line_sales,10277612.84094184,10277612.840942344,5.04E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""LATAM""]",commercial,total_recorded_net_amount,9235762.091840819,9235762.09184122,4.01E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_order_items,41260,41260,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_quantity,83680,83680,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_discount_amount,839493.3100699997,839493.310069985,1.47E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_item_profit,857753.4411071065,857753.441107099,7.5E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_line_sales,8273743.74061667,8273743.740617017,3.47E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_net_amount,7434262.652838569,7434262.652838773,2.04E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_discount_amount,839493.3100699936,839493.310069985,8.6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_item_profit,857753.4411071052,857753.441107099,6.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_line_sales,8273743.740616841,8273743.740617017,1.76E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""Pacific Asia""]",commercial,total_recorded_net_amount,7434262.65283858,7434262.652838773,1.93E-7,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_order_items,25799,25799,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_quantity,56616,56616,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_discount_amount,513034.8205042939,513034.820504297,3.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_item_profit,564313.7803813592,564313.780381358,1.2E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_line_sales,5066528.710962363,5066528.710962289,7.4E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_net_amount,4553499.921016535,4553499.921016465,7.0E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_discount_amount,513034.8205042966,513034.820504297,4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_item_profit,564313.7803813596,564313.780381358,1.6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_line_sales,5066528.710962316,5066528.710962289,2.7E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_market,"[""USCA""]",commercial,total_recorded_net_amount,4553499.921016522,4553499.921016465,5.7E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_order_items,5322,5322,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_quantity,11854,11854,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_recorded_discount_amount,106209.28010808112,106209.280108081,1.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_recorded_item_profit,111660.74013174493,111660.740131745,7E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_recorded_line_sales,1051590.0801973636,1051590.080197363,6E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_recorded_net_amount,945382.1605344303,945382.1605344249,5.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_recorded_item_profit,111660.74013174503,111660.740131745,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_recorded_line_sales,1051590.0801973664,1051590.080197363,3.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-01-01""]",commercial,total_recorded_net_amount,945382.1605344311,945382.1605344249,6.2E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_order_items,4729,4729,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_quantity,10438,10438,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_discount_amount,93998.57010801908,93998.570108019,8E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_item_profit,99140.6601958811,99140.660195881,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_line_sales,927009.898168046,927009.898168041,5E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_net_amount,833012.4292531278,833012.429253123,4.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_discount_amount,93998.570108019,93998.570108019,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_item_profit,99140.66019588104,99140.660195881,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_line_sales,927009.8981680465,927009.898168041,5.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-02-01""]",commercial,total_recorded_net_amount,833012.4292531288,833012.429253123,5.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_order_items,5362,5362,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_quantity,12062,12062,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_discount_amount,107204.88011293017,107204.88011293,1.7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_item_profit,113778.2101911269,113778.210191127,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_line_sales,1051253.6903342747,1051253.690334273,1.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_net_amount,944050.1104723578,944050.110472353,4.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_discount_amount,107204.88011293008,107204.88011293,8E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_item_profit,113778.21019112694,113778.210191127,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_line_sales,1051253.6903342772,1051253.690334273,4.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-03-01""]",commercial,total_recorded_net_amount,944050.1104723585,944050.110472353,5.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_order_items,5126,5126,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_quantity,11287,11287,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_discount_amount,102460.16009527881,102460.160095279,1.9E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_item_profit,108083.67995662906,108083.679956629,6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_line_sales,1014463.2798225952,1014463.279822583,1.22E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_net_amount,912004.400261316,912004.400261305,1.1E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_discount_amount,102460.16009527897,102460.160095279,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_item_profit,108083.67995662907,108083.679956629,7E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_line_sales,1014463.2798225957,1014463.279822583,1.27E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-04-01""]",commercial,total_recorded_net_amount,912004.4002613173,912004.400261305,1.23E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_order_items,5357,5357,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_quantity,11902,11902,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_discount_amount,106539.92006512081,106539.920065121,1.9E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_item_profit,112147.90014327693,112147.900143277,7E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_line_sales,1050478.4401524926,1050478.44015248,1.26E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_net_amount,943939.7699561436,943939.76995613,1.36E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_discount_amount,106539.92006512092,106539.920065121,8E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_item_profit,112147.90014327697,112147.900143277,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_line_sales,1050478.4401524924,1050478.44015248,1.24E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-05-01""]",commercial,total_recorded_net_amount,943939.7699561412,943939.76995613,1.12E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_order_items,5134,5134,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_quantity,11203,11203,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_discount_amount,103765.36010370287,103765.360103703,1.3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_item_profit,110147.16031314191,110147.160313142,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_line_sales,1024006.1698320424,1024006.169832033,9.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_net_amount,920242.0602755921,920242.060275583,9.1E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_discount_amount,103765.36010370306,103765.360103703,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_item_profit,110147.16031314217,110147.160313142,1.7E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_line_sales,1024006.1698320437,1024006.169832033,1.07E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-06-01""]",commercial,total_recorded_net_amount,920242.0602755931,920242.060275583,1.01E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_order_items,5299,5299,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_quantity,11800,11800,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_discount_amount,105145.67009650214,105145.670096502,1.4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_item_profit,115624.05987866802,115624.059878668,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_line_sales,1038081.1900958807,1038081.190095872,8.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_net_amount,932936.7902266593,932936.790226654,5.3E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_discount_amount,105145.67009650212,105145.670096502,1.2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_item_profit,115624.05987866805,115624.059878668,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_line_sales,1038081.1900958782,1038081.190095872,6.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-07-01""]",commercial,total_recorded_net_amount,932936.7902266607,932936.790226654,6.7E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_order_items,5273,5273,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_quantity,11612,11612,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_discount_amount,104303.0100967601,104303.01009676,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_item_profit,117979.77030153098,117979.770301531,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_line_sales,1029494.6906387685,1029494.690638762,6.5E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_net_amount,925192.8705357685,925192.870535762,6.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_discount_amount,104303.01009676003,104303.01009676,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_item_profit,117979.77030153095,117979.770301531,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_line_sales,1029494.6906387648,1029494.690638762,2.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-08-01""]",commercial,total_recorded_net_amount,925192.8705357647,925192.870535762,2.7E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_order_items,5140,5140,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_quantity,11366,11366,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_recorded_discount_amount,103817.56011492608,103817.560114926,8E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_recorded_item_profit,113467.940118142,113467.940118142,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_recorded_line_sales,1018338.5999745405,1018338.599974533,7.5E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_recorded_net_amount,914522.3701434095,914522.370143404,5.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_recorded_item_profit,113467.94011814185,113467.940118142,1.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_recorded_line_sales,1018338.5999745373,1018338.599974533,4.3E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-09-01""]",commercial,total_recorded_net_amount,914522.3701434094,914522.370143404,5.4E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_order_items,5302,5302,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_quantity,11703,11703,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_discount_amount,106024.42009145816,106024.420091458,1.6E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_item_profit,101757.87003983902,101757.870039839,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_line_sales,1049154.2704332974,1049154.27043329,7.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_net_amount,943131.1002130369,943131.10021303,6.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_discount_amount,106024.42009145804,106024.420091458,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_item_profit,101757.87003983904,101757.870039839,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_line_sales,1049154.2704332918,1049154.27043329,1.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-10-01""]",commercial,total_recorded_net_amount,943131.1002130338,943131.10021303,3.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_order_items,5235,5235,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_quantity,11463,11463,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_recorded_discount_amount,104518.97008950813,104518.970089508,1.3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_recorded_item_profit,104427.36011952907,104427.360119529,7E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_recorded_line_sales,1029120.2406187383,1029120.240618734,4.3E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_recorded_discount_amount,104518.9700895081,104518.970089508,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_recorded_item_profit,104427.36011952904,104427.360119529,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_recorded_line_sales,1029120.2406187372,1029120.240618734,3.2E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-11-01""]",commercial,total_recorded_net_amount,924602.5705466127,924602.570546607,5.7E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_order_items,5371,5371,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_quantity,11790,11790,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_discount_amount,107315.25008798309,107315.250087983,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_item_profit,110641.54988098906,110641.549880989,6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_line_sales,1057840.8806148027,1057840.880614801,1.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_net_amount,950526.9205523069,950526.920552301,5.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_discount_amount,107315.25008798306,107315.250087983,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_item_profit,110641.54988098878,110641.549880989,2.2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_line_sales,1057840.8806147992,1057840.880614801,1.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2015-12-01""]",commercial,total_recorded_net_amount,950526.9205523041,950526.920552301,3.1E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_order_items,5317,5317,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_quantity,11597,11597,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_discount_amount,106025.8800994891,106025.880099489,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_item_profit,106780.95022869692,106780.950228697,8E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_line_sales,1046308.2505002171,1046308.250500212,5.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_net_amount,940283.6303754178,940283.630375412,5.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_discount_amount,106025.88009948909,106025.880099489,9E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_item_profit,106780.95022869694,106780.950228697,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_line_sales,1046308.2505002185,1046308.250500212,6.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-01-01""]",commercial,total_recorded_net_amount,940283.6303754172,940283.630375412,5.2E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_order_items,4894,4894,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_quantity,10765,10765,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_discount_amount,98427.30008306705,98427.300083067,5E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_item_profit,86809.490641663,86809.490641663,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_line_sales,968542.8490254213,968542.849025412,9.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_net_amount,870116.7497867298,870116.749786724,5.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_discount_amount,98427.30008306708,98427.300083067,8E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_item_profit,86809.49064166295,86809.490641663,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_line_sales,968542.8490254222,968542.849025412,1.02E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-02-01""]",commercial,total_recorded_net_amount,870116.74978673,870116.749786724,6E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_order_items,5210,5210,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_quantity,11349,11349,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_recorded_discount_amount,104366.66010425315,104366.660104253,1.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_recorded_discount_amount,104366.66010425313,104366.660104253,1.3E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_recorded_item_profit,101259.99024981001,101259.99024981,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_recorded_line_sales,1025853.1208179761,1025853.120817973,3.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_recorded_net_amount,921487.7305599379,921487.730559933,4.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_recorded_line_sales,1025853.1208179768,1025853.120817973,3.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-03-01""]",commercial,total_recorded_net_amount,921487.7305599384,921487.730559933,5.4E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_order_items,5097,5097,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_quantity,11208,11208,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_discount_amount,100719.84009295709,100719.840092957,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_item_profit,114976.619906938,114976.619906938,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_line_sales,1001211.5797783681,1001211.579778363,5.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_net_amount,900492.9199093012,900492.919909295,6.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_discount_amount,100719.84009295706,100719.840092957,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_item_profit,114976.61990693802,114976.619906938,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_line_sales,1001211.5797783684,1001211.579778363,5.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-04-01""]",commercial,total_recorded_net_amount,900492.9199093014,900492.919909295,6.4E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_order_items,5302,5302,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_quantity,11603,11603,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_discount_amount,104423.22012245216,104423.220122452,1.6E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_item_profit,110716.12011133497,110716.120111335,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_line_sales,1029400.2007233278,1029400.200723323,4.8E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_net_amount,924978.2207438694,924978.220743864,5.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_discount_amount,104423.22012245207,104423.220122452,7E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_item_profit,110716.12011133498,110716.120111335,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_line_sales,1029400.2007233279,1029400.200723323,4.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-05-01""]",commercial,total_recorded_net_amount,924978.2207438714,924978.220743864,7.4E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_order_items,5054,5054,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_quantity,11008,11008,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_discount_amount,101612.76008819009,101612.76008819,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_item_profit,104196.07010811899,104196.070108119,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_line_sales,1003059.5500050066,1003059.550005001,5.6E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_net_amount,901448.0101860777,901448.010186072,5.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_discount_amount,101612.76008819,101612.76008819,0E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_item_profit,104196.07010811898,104196.070108119,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_line_sales,1003059.5500050087,1003059.550005001,7.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-06-01""]",commercial,total_recorded_net_amount,901448.0101860792,901448.010186072,7.2E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_order_items,5305,5305,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_quantity,11652,11652,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_discount_amount,106500.52008336618,106500.520083366,1.8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_item_profit,119941.72018309192,119941.720183092,8E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_line_sales,1045715.6208620043,1045715.620862,4.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_net_amount,939216.4005996548,939216.40059965,4.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_discount_amount,106500.52008336614,106500.520083366,1.4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_item_profit,119941.72018309197,119941.720183092,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_line_sales,1045715.6208620055,1045715.620862,5.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-07-01""]",commercial,total_recorded_net_amount,939216.4005996569,939216.40059965,6.9E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_order_items,5334,5334,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_quantity,11683,11683,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_discount_amount,105792.5201061221,105792.520106122,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_item_profit,110729.54011703197,110729.540117032,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_line_sales,1048200.2511136158,1048200.251113612,3.8E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_net_amount,942408.940467759,942408.940467754,5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_discount_amount,105792.52010612197,105792.520106122,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_item_profit,110729.54011703208,110729.540117032,8E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_line_sales,1048200.2511136169,1048200.251113612,4.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-08-01""]",commercial,total_recorded_net_amount,942408.9404677597,942408.940467754,5.7E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_order_items,5160,5160,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_quantity,11284,11284,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_discount_amount,102026.62009405802,102026.620094058,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_item_profit,123384.70997705897,123384.709977059,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_line_sales,1002397.0399380202,1002397.039938014,6.2E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_net_amount,900371.6299615998,900371.629961594,5.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_discount_amount,102026.62009405796,102026.620094058,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_item_profit,123384.70997705893,123384.709977059,7E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_line_sales,1002397.0399380205,1002397.039938014,6.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-09-01""]",commercial,total_recorded_net_amount,900371.6299616011,900371.629961594,7.1E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_order_items,5398,5398,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_quantity,11936,11936,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_discount_amount,106249.53009281508,106249.530092815,8E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_item_profit,116781.97004818698,116781.970048187,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_line_sales,1048130.5504065069,1048130.550406502,4.9E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_net_amount,941882.2801946684,941882.280194664,4.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_discount_amount,106249.53009281507,106249.530092815,7E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_item_profit,116781.97004818701,116781.970048187,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_line_sales,1048130.5504065062,1048130.550406502,4.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-10-01""]",commercial,total_recorded_net_amount,941882.2801946695,941882.280194664,5.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_order_items,5210,5210,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_quantity,11493,11493,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_discount_amount,106394.08007392717,106394.080073927,1.7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_item_profit,109539.19996230904,109539.199962309,4E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_line_sales,1047590.141074617,1047590.141074611,6E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_net_amount,941197.3609678346,941197.3609678299,4.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_discount_amount,106394.08007392706,106394.080073927,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_item_profit,109539.199962309,109539.199962309,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_line_sales,1047590.1410746162,1047590.141074611,5.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-11-01""]",commercial,total_recorded_net_amount,941197.360967835,941197.3609678299,5.1E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_order_items,5269,5269,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_quantity,11774,11774,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_discount_amount,105296.60011113719,105296.600111137,1.9E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_item_profit,105002.68993700792,105002.68993700799,7E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_line_sales,1037408.1701250063,1037408.170125002,4.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_net_amount,932112.8900841378,932112.890084133,4.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_discount_amount,105296.6001111371,105296.600111137,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_item_profit,105002.68993700802,105002.68993700799,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_line_sales,1037408.1701250057,1037408.170125002,3.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2016-12-01""]",commercial,total_recorded_net_amount,932112.8900841391,932112.890084133,6.1E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_order_items,5217,5217,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_quantity,11605,11605,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_discount_amount,104226.64009067425,104226.640090674,2.5E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_item_profit,114843.85027699913,114843.850276999,1.3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_line_sales,1029698.0201477269,1029698.020147722,4.9E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_net_amount,925472.6198405302,925472.619840525,5.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_discount_amount,104226.64009067416,104226.640090674,1.6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_item_profit,114843.85027699915,114843.850276999,1.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_line_sales,1029698.0201477263,1029698.020147722,4.3E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-01-01""]",commercial,total_recorded_net_amount,925472.6198405308,925472.619840525,5.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_order_items,4906,4906,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_quantity,11070,11070,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_recorded_discount_amount,100611.81007509309,100611.810075093,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_recorded_item_profit,115111.07009721387,115111.070097214,1.3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_recorded_line_sales,992534.8987903562,992534.898790352,4.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_recorded_discount_amount,100611.81007509297,100611.810075093,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_recorded_item_profit,115111.07009721397,115111.070097214,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_recorded_line_sales,992534.898790356,992534.898790352,4E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-02-01""]",commercial,total_recorded_net_amount,891924.2896926068,891924.289692601,5.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_order_items,5347,5347,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_quantity,11676,11676,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_discount_amount,105715.63009496918,105715.630094969,1.8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_item_profit,118688.90021144997,118688.90021145,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_line_sales,1048004.7810653455,1048004.781065341,4.5E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_net_amount,942290.4306515881,942290.430651583,5.1E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_discount_amount,105715.63009496914,105715.630094969,1.4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_item_profit,118688.90021144995,118688.90021145,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_line_sales,1048004.781065345,1048004.781065341,4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-03-01""]",commercial,total_recorded_net_amount,942290.4306515888,942290.430651583,5.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_order_items,5212,5212,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_quantity,11189,11189,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_discount_amount,106004.6900719153,106004.690071915,3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_item_profit,115961.06019266705,115961.060192667,5E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_line_sales,1038321.6208700547,1038321.620870051,3.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_net_amount,932318.2005746651,932318.20057466,5.1E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_discount_amount,106004.69007191519,106004.690071915,1.9E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_item_profit,115961.0601926671,115961.060192667,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_line_sales,1038321.620870053,1038321.620870051,2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-04-01""]",commercial,total_recorded_net_amount,932318.200574666,932318.20057466,6E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_order_items,5317,5317,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_quantity,11033,11033,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_discount_amount,112287.53010282722,112287.530102827,2.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_item_profit,115014.64001426991,115014.64001427,9E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_line_sales,1105485.3218960944,1105485.32189609,4.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_net_amount,993199.0507795857,993199.05077958,5.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_discount_amount,112287.5301028272,112287.530102827,2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_item_profit,115014.64001426988,115014.64001427,1.2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_line_sales,1105485.321896094,1105485.32189609,4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-05-01""]",commercial,total_recorded_net_amount,993199.0507795853,993199.05077958,5.3E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_order_items,4951,4951,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_quantity,10194,10194,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_discount_amount,104641.62005161619,104641.620051616,1.9E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_item_profit,110399.2903046859,110399.290304686,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_line_sales,1032086.4903108252,1032086.4903108199,5.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_net_amount,927445.9701668351,927445.97016683,5.1E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_discount_amount,104641.62005161605,104641.620051616,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_item_profit,110399.29030468594,110399.290304686,6E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_line_sales,1032086.4903108238,1032086.4903108199,3.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-06-01""]",commercial,total_recorded_net_amount,927445.9701668356,927445.97016683,5.6E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_order_items,5318,5318,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_quantity,11091,11091,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_recorded_discount_amount,111951.16007178415,111951.160071784,1.5E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_recorded_item_profit,113026.70003808096,113026.700038081,4E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_recorded_line_sales,1104373.360979252,1104373.36097925,2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_recorded_discount_amount,111951.16007178408,111951.160071784,8E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_recorded_item_profit,113026.700038081,113026.700038081,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_recorded_line_sales,1104373.3609792548,1104373.36097925,4.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-07-01""]",commercial,total_recorded_net_amount,992423.430502756,992423.43050275,6E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_order_items,5305,5305,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_quantity,11095,11095,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_discount_amount,112830.56008905914,112830.560089059,1.4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_item_profit,131501.1602111488,131501.160211149,2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_line_sales,1109337.1712568104,1109337.17125681,4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_net_amount,996507.8807476147,996507.88074761,4.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_discount_amount,112830.56008905896,112830.560089059,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_item_profit,131501.16021114885,131501.160211149,1.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_line_sales,1109337.1712568128,1109337.17125681,2.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-08-01""]",commercial,total_recorded_net_amount,996507.8807476165,996507.88074761,6.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_order_items,5189,5189,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_quantity,10502,10502,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_discount_amount,116664.5100811861,116664.510081186,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_item_profit,122462.390152852,122462.390152852,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_line_sales,1143775.1076231897,1143775.10762319,3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_net_amount,1027111.7287129342,1027111.72871293,4.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_discount_amount,116664.51008118608,116664.510081186,8E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_item_profit,122462.39015285202,122462.390152852,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_line_sales,1143775.1076231932,1143775.10762319,3.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-09-01""]",commercial,total_recorded_net_amount,1027111.7287129363,1027111.72871293,6.3E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_order_items,2255,2255,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_quantity,2490,2490,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_recorded_discount_amount,107913.67999534501,107913.679995345,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_recorded_discount_amount,107913.67999534502,107913.679995345,2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_recorded_item_profit,113447.16988253195,113447.169882532,5E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_recorded_line_sales,1073994.1690205545,1073994.1690205599,5.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_recorded_net_amount,966081.4097694298,966081.409769428,1.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_recorded_line_sales,1073994.169020556,1073994.1690205599,3.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-10-01""]",commercial,total_recorded_net_amount,966081.4097694295,966081.409769428,1.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_order_items,2055,2055,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_quantity,2055,2055,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_recorded_discount_amount,63521.57979545099,63521.579795451,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_recorded_item_profit,67791.25020468203,67791.250204682,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_recorded_line_sales,626914.383667013,626914.38366701,3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_recorded_net_amount,563393.4701009591,563393.47010096,9E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_recorded_item_profit,67791.250204682,67791.250204682,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_recorded_line_sales,626914.3836670128,626914.38366701,2.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-11-01""]",commercial,total_recorded_net_amount,563393.4701009593,563393.47010096,7E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_order_items,2124,2124,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_quantity,2124,2124,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_discount_amount,51170.479901647006,51170.479901647,6E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_item_profit,65837.62974494099,65837.629744941,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_line_sales,503910.81734302256,503910.81734302,2.56E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_net_amount,452741.5308749912,452741.530874991,2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_discount_amount,51170.47990164701,51170.479901647,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_item_profit,65837.62974494102,65837.629744941,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_line_sales,503910.81734302186,503910.81734302,1.86E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2017-12-01""]",commercial,total_recorded_net_amount,452741.53087499086,452741.530874991,1.4E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_order_items,2123,2123,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_quantity,2123,2123,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_discount_amount,33699.92984889996,33699.9298489,4E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_item_profit,33841.889977086,33841.889977086,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_line_sales,331650.11515684094,331650.11515684,9.4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_net_amount,297952.05099456554,297952.050994565,5.4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_discount_amount,33699.929848900014,33699.9298489,1.4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_item_profit,33841.889977086015,33841.889977086,1.5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_line_sales,331650.1151568396,331650.11515684,4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_monthly,"[""2018-01-01""]",commercial,total_recorded_net_amount,297952.0509945653,297952.050994565,3E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_product,"[820, 19, ""Nike Men's Fingertrap Max Training Shoe"", 2, ""Soccer"", 2, ""Fitness""]",commercial,total_order_items,64,64,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_product,"[820, 19, ""Nike Men's Fingertrap Max Training Shoe"", 2, ""Soccer"", 2, ""Fitness""]",commercial,total_quantity,64,64,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_product,"[820, 19, ""Nike Men's Fingertrap Max Training Shoe"", 2, ""Soccer"", 2, ""Fitness""]",commercial,total_recorded_discount_amount,742.4799995440001,742.479999544,1E-13,0.0001,PASS
@@ -1552,165 +1552,165 @@ live_grouped,mart.vw_commercial_kpi_product,"[937, 1363, ""Summer dresses"", 76,
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_order_items,1677,1677,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_quantity,3700,3700,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_recorded_discount_amount,34350.95002675503,34350.950026755,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_recorded_item_profit,33447.269959689,33447.269959689,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_recorded_line_sales,327263.01639366226,327263.01639366,2.26E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_recorded_net_amount,292912.5631619416,292912.56316194,1.6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_recorded_item_profit,33447.269959688994,33447.269959689,6E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_recorded_line_sales,327263.0163936622,327263.01639366,2.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Central Africa""]",commercial,total_recorded_net_amount,292912.5631619414,292912.56316194,1.4E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_order_items,1852,1852,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_quantity,4048,4048,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_recorded_discount_amount,38181.02002989703,38181.020029897,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_recorded_item_profit,43167.72992689002,43167.72992689,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_recorded_line_sales,376234.89748400485,376234.897484002,2.85E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_recorded_net_amount,338054.31389209384,338054.313892092,1.84E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_recorded_item_profit,43167.72992689001,43167.72992689,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_recorded_line_sales,376234.89748400473,376234.897484002,2.73E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""East Africa""]",commercial,total_recorded_net_amount,338054.3138920937,338054.313892092,1.7E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_order_items,3232,3232,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_quantity,7155,7155,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_discount_amount,62510.96010762197,62510.960107622,3E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_item_profit,64599.86000892894,64599.860008929,6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_line_sales,634752.2225879778,634752.222587971,6.8E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_net_amount,572241.9663370864,572241.966337082,4.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_discount_amount,62510.96010762196,62510.960107622,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_item_profit,64599.86000892897,64599.860008929,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_line_sales,634752.2225879781,634752.222587971,7.1E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""North Africa""]",commercial,total_recorded_net_amount,572241.9663370865,572241.966337082,4.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_order_items,1157,1157,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_quantity,2507,2507,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_recorded_discount_amount,23949.39002110201,23949.390021102,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_recorded_item_profit,30826.050145997004,30826.050145997,4E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_recorded_line_sales,228251.59450552065,228251.59450551998,6.7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_recorded_net_amount,204302.52221759013,204302.52221759,1.3E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_recorded_item_profit,30826.050145997,30826.050145997,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_recorded_line_sales,228251.5945055205,228251.59450551998,5.2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""Southern Africa""]",commercial,total_recorded_net_amount,204302.52221758998,204302.52221759,2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_order_items,3696,3696,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_quantity,8193,8193,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_discount_amount,73784.05006134894,73784.050061349,6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_item_profit,80030.27003094602,80030.270030946,2E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_line_sales,727951.1942320094,727951.194232003,6.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_net_amount,654168.0272417077,654168.027241702,5.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_discount_amount,73784.05006134897,73784.050061349,3E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_item_profit,80030.27003094599,80030.270030946,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_line_sales,727951.1942320112,727951.194232003,8.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Africa"", ""West Africa""]",commercial,total_recorded_net_amount,654168.0272417075,654168.027241702,5.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_order_items,3920,3920,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_quantity,8806,8806,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_recorded_discount_amount,77960.36006851998,77960.36006852,2E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_recorded_item_profit,79717.04992017901,79717.049920179,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_recorded_line_sales,774266.5650749867,774266.56507498,6.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_recorded_net_amount,696307.187761815,696307.18776181,5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_recorded_line_sales,774266.5650749888,774266.56507498,8.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Eastern Europe""]",commercial,total_recorded_net_amount,696307.1877618158,696307.18776181,5.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_order_items,9792,9792,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_quantity,20402,20402,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_discount_amount,216470.7302196676,216470.730219668,4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_item_profit,233450.60064695874,233450.600646958,7.4E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_line_sales,2155830.6485881144,2155830.648588132,1.76E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_net_amount,1939362.4270527058,1939362.427052712,6.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_discount_amount,216470.73021966763,216470.730219668,3.7E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_item_profit,233450.60064695828,233450.600646958,2.8E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_line_sales,2155830.6485881163,2155830.648588132,1.57E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Northern Europe""]",commercial,total_recorded_net_amount,1939362.4270527023,1939362.427052712,9.7E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_order_items,9431,9431,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_quantity,19526,19526,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_discount_amount,210395.3502031577,210395.350203158,3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_item_profit,230829.22988296396,230829.229882964,4E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_line_sales,2047918.8168842462,2047918.816884261,1.48E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_net_amount,1837525.8170129373,1837525.817012941,3.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_discount_amount,210395.35020315775,210395.350203158,2.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_item_profit,230829.22988296405,230829.229882964,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_line_sales,2047918.816884249,2047918.816884261,1.2E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Southern Europe""]",commercial,total_recorded_net_amount,1837525.817012935,1837525.817012941,6E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_order_items,27109,27109,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_quantity,56504,56504,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_discount_amount,598384.3104137963,598384.31041379,6.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_item_profit,625446.080547809,625446.080547806,3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_line_sales,5894380.765107633,5894380.765107667,3.4E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_net_amount,5296002.88984227,5296002.889842288,1.8E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_discount_amount,598384.3104137977,598384.31041379,7.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_item_profit,625446.0805478096,625446.080547806,3.6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_line_sales,5894380.765107602,5894380.765107667,6.5E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Europe"", ""Western Europe""]",commercial,total_recorded_net_amount,5296002.889842257,5296002.889842288,3.1E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_order_items,8318,8318,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_quantity,18204,18204,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_discount_amount,169352.55015118,169352.55015118,0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_item_profit,171825.64002362083,171825.640023621,1.7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_line_sales,1651019.3322579013,1651019.332257893,8.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_net_amount,1481668.68621402,1481668.686214007,1.3E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_discount_amount,169352.55015118016,169352.55015118,1.6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_item_profit,171825.6400236209,171825.640023621,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_line_sales,1651019.3322578934,1651019.332257893,4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Caribbean""]",commercial,total_recorded_net_amount,1481668.6862140154,1481668.686214007,8.4E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_order_items,28341,28341,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_quantity,62091,62091,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_discount_amount,571869.4104650419,571869.410465044,2.1E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_item_profit,616341.5706508085,616341.570650805,3.5E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_line_sales,5665712.101056043,5665712.101056057,1.4E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_net_amount,5093849.716162949,5093849.716162856,9.3E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_discount_amount,571869.4104650469,571869.410465044,2.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_item_profit,616341.5706508087,616341.570650805,3.7E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_line_sales,5665712.101056031,5665712.101056057,2.6E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""Central America""]",commercial,total_recorded_net_amount,5093849.71616291,5093849.716162856,5.4E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_order_items,14935,14935,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_quantity,32647,32647,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_discount_amount,300641.1902502001,300641.190250202,1.9E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_item_profit,335154.4008171163,335154.400817116,3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_line_sales,2960881.407628321,2960881.407628394,7.3E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_net_amount,2660243.689464301,2660243.6894643568,5.58E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_discount_amount,300641.1902502,300641.190250202,2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_item_profit,335154.4008171165,335154.400817116,5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_line_sales,2960881.407628347,2960881.407628394,4.7E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""LATAM"", ""South America""]",commercial,total_recorded_net_amount,2660243.6894643093,2660243.6894643568,4.75E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_order_items,553,553,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_quantity,1214,1214,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_discount_amount,11886.360009810998,11886.360009811,2E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_item_profit,13045.280051435006,13045.280051435,6E-12,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_line_sales,109839.93219668994,109839.93219669,6E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_net_amount,97953.69091414995,97953.69091415,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_discount_amount,11886.360009811,11886.360009811,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_item_profit,13045.280051435004,13045.280051435,4E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_line_sales,109839.93219668996,109839.93219669,4E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Central Asia""]",commercial,total_recorded_net_amount,97953.69091414996,97953.69091415,4E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_order_items,7280,7280,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_quantity,14359,14359,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_discount_amount,152090.2099254778,152090.209925478,2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_item_profit,147368.01061427288,147368.010614273,1.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_line_sales,1486401.3381739492,1486401.338173953,3.8E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_net_amount,1334313.412654504,1334313.412654495,9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_discount_amount,152090.2099254781,152090.209925478,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_item_profit,147368.01061427305,147368.010614273,5E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_line_sales,1486401.3381739482,1486401.338173953,4.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Eastern Asia""]",commercial,total_recorded_net_amount,1334313.412654497,1334313.412654495,2E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_order_items,10148,10148,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_quantity,20430,20430,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_discount_amount,206660.62004607968,206660.62004608,3.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_item_profit,201478.02048424404,201478.02048424399,5E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_line_sales,2016654.1995615833,2016654.199561614,3.07E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_net_amount,1809996.5475716228,1809996.5475716349,1.21E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_discount_amount,206660.6200460801,206660.62004608,1E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_item_profit,201478.02048424413,201478.02048424399,1.4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_line_sales,2016654.1995615966,2016654.199561614,1.74E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Oceania""]",commercial,total_recorded_net_amount,1809996.547571625,1809996.5475716349,9.9E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_order_items,7731,7731,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_quantity,15624,15624,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_recorded_discount_amount,156318.69000657712,156318.690006577,1.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_recorded_item_profit,165703.9001239189,165703.900123919,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_recorded_line_sales,1553680.920196454,1553680.920196465,1.1E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_recorded_net_amount,1397364.5733736833,1397364.573373674,9.3E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_recorded_item_profit,165703.90012391884,165703.900123919,1.6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_recorded_line_sales,1553680.9201964608,1553680.920196465,4.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""South Asia""]",commercial,total_recorded_net_amount,1397364.5733736795,1397364.573373674,5.5E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_order_items,9539,9539,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_quantity,18835,18835,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_discount_amount,193945.3599993769,193945.359999377,1E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_item_profit,211342.81978621852,211342.81978621898,4.6E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_line_sales,1932495.566839361,1932495.566839391,3.0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_net_amount,1738553.4361500721,1738553.436150082,9.9E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_discount_amount,193945.359999377,193945.359999377,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_item_profit,211342.81978621875,211342.81978621898,2.3E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_line_sales,1932495.5668393737,1932495.566839391,1.73E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""Southeast Asia""]",commercial,total_recorded_net_amount,1738553.4361500754,1738553.436150082,6.6E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_order_items,6009,6009,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_quantity,13218,13218,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_recorded_discount_amount,118592.0700826622,118592.070082662,2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_recorded_item_profit,118815.41004700898,118815.410047009,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_recorded_discount_amount,118592.07008266215,118592.070082662,1.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_recorded_item_profit,118815.41004700889,118815.410047009,1.1E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_recorded_line_sales,1174671.7836489074,1174671.783648904,3.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_recorded_net_amount,1056080.9921747416,1056080.992174737,4.6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""Pacific Asia"", ""West Asia""]",commercial,total_recorded_net_amount,1056080.9921747418,1056080.992174737,4.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_order_items,959,959,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_quantity,2183,2183,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_recorded_discount_amount,18603.820031908,18603.820031908,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_recorded_item_profit,23900.70995984999,23900.70995985,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_recorded_line_sales,186861.04357377015,186861.04357377,1.5E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_recorded_item_profit,23900.709959850003,23900.70995985,3E-12,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_recorded_line_sales,186861.0435737701,186861.04357377,1E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""Canada""]",commercial,total_recorded_net_amount,168257.4216870499,168257.42168705,1E-10,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_order_items,6915,6915,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_quantity,15108,15108,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_recorded_discount_amount,139158.4501324693,139158.450132469,3E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_recorded_item_profit,156263.30019387117,156263.300193871,1.7E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_recorded_line_sales,1371111.9870170164,1371111.987017012,4.4E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_recorded_net_amount,1231955.1338965388,1231955.133896532,6.8E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_recorded_item_profit,156263.30019387102,156263.300193871,2E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_recorded_line_sales,1371111.9870170162,1371111.987017012,4.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""East of USA""]",commercial,total_recorded_net_amount,1231955.133896541,1231955.133896532,9E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_order_items,4045,4045,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_quantity,8804,8804,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_discount_amount,78880.52005278599,78880.520052786,1E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_item_profit,88114.87989750592,88114.879897506,8E-11,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_line_sales,785783.9456603352,785783.94566033,5.2E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_net_amount,706904.3379142663,706904.33791426,6.3E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_discount_amount,78880.520052786,78880.520052786,0E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_item_profit,88114.87989750599,88114.879897506,1E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_line_sales,785783.9456603382,785783.94566033,8.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""South of  USA""]",commercial,total_recorded_net_amount,706904.3379142657,706904.33791426,5.7E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_order_items,5887,5887,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_quantity,12974,12974,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_recorded_discount_amount,117227.7100994552,117227.710099455,2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_recorded_item_profit,131094.229874934,131094.229874934,0E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_recorded_line_sales,1151355.7733283967,1151355.773328393,3.7E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_recorded_net_amount,1034129.4315050936,1034129.431505088,5.6E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_recorded_item_profit,131094.22987493407,131094.229874934,7E-11,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_recorded_line_sales,1151355.7733283984,1151355.773328393,5.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""US Center""]",commercial,total_recorded_net_amount,1034129.4315050938,1034129.431505088,5.8E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_order_items,7993,7993,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_quantity,17547,17547,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_discount_amount,159164.32018767938,159164.320187679,3.8E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_item_profit,164940.66045519715,164940.660455197,1.5E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_line_sales,1571415.9613827956,1571415.961382784,1.16E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_net_amount,1412253.5960135432,1412253.596013535,8.2E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_discount_amount,159164.32018767932,159164.320187679,3.2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_item_profit,164940.6604551972,164940.660455197,2E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_line_sales,1571415.9613827844,1571415.961382784,4E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_region,"[""USCA"", ""West of USA""]",commercial,total_recorded_net_amount,1412253.5960135413,1412253.596013535,6.3E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_order_items,27814,27814,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_quantity,59286,59286,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_discount_amount,573925.2103886683,573925.210388667,1.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_item_profit,643121.9207390633,643121.920739061,2.3E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_line_sales,5674369.758202583,5674369.758202553,3.0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_net_amount,5100451.0725432085,5100451.072543172,3.65E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_discount_amount,573925.2103886679,573925.210388667,9E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_item_profit,643121.9207390634,643121.920739061,2.4E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_line_sales,5674369.758202568,5674369.758202553,1.5E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[136, ""First Class""]",commercial,total_recorded_net_amount,5100451.072543182,5100451.072543172,1.0E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_order_items,9737,9737,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_quantity,20932,20932,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_recorded_discount_amount,197329.5901618654,197329.590161866,6E-10,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_recorded_discount_amount,197329.59016186596,197329.590161866,4E-11,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_recorded_item_profit,203018.43024189788,203018.430241898,1.2E-10,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_recorded_line_sales,1942528.5570090555,1942528.557009085,2.95E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_recorded_net_amount,1745201.5278633256,1745201.527863337,1.14E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_recorded_line_sales,1942528.5570090704,1942528.557009085,1.46E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[137, ""Same Day""]",commercial,total_recorded_net_amount,1745201.527863336,1745201.527863337,1E-9,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_order_items,35216,35216,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_quantity,74862,74862,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_discount_amount,728925.3304328432,728925.330432832,1.12E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_item_profit,750308.1702654376,750308.170265433,4.6E-9,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_line_sales,7145444.818358608,7145444.818358915,3.07E-7,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_net_amount,6416528.535880348,6416528.535880441,9.3E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_discount_amount,728925.3304328381,728925.330432832,6.1E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_item_profit,750308.1702654365,750308.170265433,3.5E-9,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_line_sales,7145444.81835883,7145444.818358915,8.5E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[138, ""Second Class""]",commercial,total_recorded_net_amount,6416528.535880458,6416528.535880441,1.7E-8,0.0001,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_order_items,107752,107752,0,0,PASS
 live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_quantity,228999,228999,0,0,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_discount_amount,2230198.271609164,2230198.271609204,4.0E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_item_profit,2370454.45280392,2370454.452803965,4.5E-8,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_line_sales,22022391.87981085,22022391.879809294,0.000001556,0.0001,PASS
-live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_net_amount,19792221.243930645,19792221.243929666,9.79E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_discount_amount,2230198.271609162,2230198.271609204,4.2E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_item_profit,2370454.4528039154,2370454.452803965,4.96E-8,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_line_sales,22022391.87980953,22022391.879809294,2.36E-7,0.0001,PASS
+live_grouped,mart.vw_commercial_kpi_shipping_mode,"[139, ""Standard Class""]",commercial,total_recorded_net_amount,19792221.243929803,19792221.243929666,1.37E-7,0.0001,PASS
 live_grouped,mart.vw_logistics_kpi_customer_segment,"[130, ""Consumer""]",logistics,avg_actual_shipping_days,3.505887,3.505887,0.000000,0,PASS
 live_grouped,mart.vw_logistics_kpi_customer_segment,"[130, ""Consumer""]",logistics,avg_scheduled_shipping_days,2.939964,2.939964,0.000000,0,PASS
 live_grouped,mart.vw_logistics_kpi_customer_segment,"[130, ""Consumer""]",logistics,avg_shipping_days_difference,0.565923,0.565923,0.000000,0,PASS
@@ -4829,10 +4829,10 @@ live_grouped,mart.vw_logistics_kpi_shipping_mode,"[139, ""Standard Class""]",log
 live_grouped,mart.vw_logistics_kpi_shipping_mode,"[139, ""Standard Class""]",logistics,unknown_outcome_orders,0,0,0,0,PASS
 live_overall,all_history,,commercial,total_order_items,180519,180519,0,0,PASS
 live_overall,all_history,,commercial,total_quantity,384079,384079,0,0,PASS
-live_overall,all_history,,commercial,total_recorded_discount_amount,3730378.402592539,3730378.402592569,3.0E-8,0.0001,PASS
-live_overall,all_history,,commercial,total_recorded_item_profit,3966902.974050316,3966902.974050357,4.1E-8,0.0001,PASS
-live_overall,all_history,,commercial,total_recorded_line_sales,36784735.01339378,36784735.01337984,0.00001394,0.0001,PASS
-live_overall,all_history,,commercial,total_recorded_net_amount,33054402.380230047,33054402.380216613,0.000013434,0.0001,PASS
+live_overall,all_history,,commercial,total_recorded_discount_amount,3730378.4025926134,3730378.402592569,4.44E-8,0.0001,PASS
+live_overall,all_history,,commercial,total_recorded_item_profit,3966902.974050263,3966902.974050357,9.4E-8,0.0001,PASS
+live_overall,all_history,,commercial,total_recorded_line_sales,36784735.01339543,36784735.01337984,0.00001559,0.0001,PASS
+live_overall,all_history,,commercial,total_recorded_net_amount,33054402.380228557,33054402.380216613,0.000011944,0.0001,PASS
 live_overall,all_history,,logistics,avg_actual_shipping_days,3.501518,3.501518,0.000000,0,PASS
 live_overall,all_history,,logistics,avg_scheduled_shipping_days,2.935625,2.935625,0.000000,0,PASS
 live_overall,all_history,,logistics,avg_shipping_days_difference,0.565893,0.565893,0.000000,0,PASS
