@@ -2200,3 +2200,148 @@ The existing KPI reconciliation report was unchanged during the Phase 6.8 implem
 - Recorded commercial amounts include cancelled-order items and are expressed in source units.
 - Historical calendar coverage does not establish complete source capture.
 - Fresh-kernel reproducibility and comprehensive publication privacy review remain part of Phase 6.10.
+
+
+## Phase 6.9 — Business Insight Register and Consolidated Findings
+
+### Objective
+
+Transform validated SQL and Python exploratory analytical results into traceable business insights, descriptive interpretations, analytical limitations, and recommended investigation priorities.
+
+### Deliverables
+
+| Artifact | Purpose |
+|---|---|
+| `reports/eda/insight_log.md` | Detailed business insight register |
+| `reports/eda/eda_findings.md` | Consolidated EDA findings and investigation priorities |
+
+The existing analytical implementation, KPI reconciliation report, and 34 analytical figures were reused without modification.
+
+### Implementation
+
+The business documentation was developed through the following substeps:
+
+- 6.9A — Insight register structure and logistics insights.
+- 6.9B — Commercial performance and profitability insights.
+- 6.9C — Temporal and order composition insights.
+- 6.9D — Outlier and descriptive correlation insights.
+- 6.9E — Consolidated EDA findings report.
+- 6.9F — Evidence validation, interpretation review, and documentation.
+
+### Business Insight Coverage
+
+| Insight group | Identifier range | Insights |
+|---|---|---:|
+| Logistics and fulfillment | LOG-01–LOG-06 | 6 |
+| Commercial performance and profitability | COM-01–COM-08 | 8 |
+| Temporal and order composition | TMP-01–TMP-06 | 6 |
+| Outlier and unusual values | OUT-01–OUT-04 | 4 |
+| Descriptive correlations | COR-01–COR-04 | 4 |
+| Total | | 28 |
+
+Each insight contains eight required components:
+
+1. Investigation priority.
+2. Business question.
+3. Supporting evidence.
+4. Interpretation.
+5. Business relevance.
+6. Analytical limitations.
+7. Recommended action.
+8. Evidence references.
+
+The register contains 18 high-priority and 10 medium-priority investigation recommendations.
+
+Priority assignments are qualitative business investigation recommendations rather than validated statistical risk scores.
+
+### Consolidated Findings
+
+The principal business findings include:
+
+- An overall late fulfillment rate of 57.3127% among eligible orders.
+- Different operational investigation priorities based on fulfillment rates, absolute late-order counts, and delay severity.
+- Negative-profit observations offsetting 49.4691% of positive recorded profit.
+- Eight product groups contributing 84.7233% of recorded sales.
+- A 71.0039% decrease in recorded sales alongside a 23.2153% increase in order counts between September 2017 and January 2018.
+- A substantial transition toward single-item and single-unit orders during the final observed reporting months.
+- Lower-profit-tail observations contributing 84.5644% of absolute negative profit.
+- The distinction between statistical unusual-value screening and business-defined fulfillment performance monitoring.
+
+### Automated Numerical Evidence Audit
+
+Selected written numerical values were compared against the existing reconciled SQL–Python KPI report.
+
+| Audit category | Passed comparisons |
+|---|---:|
+| Overall logistics — findings report | 10 |
+| LOG-01 evidence | 9 |
+| LOG-06 evidence | 3 |
+| Shipping-mode evidence | 12 |
+| Overall commercial — findings report | 8 |
+| COM-01 evidence | 10 |
+| Monthly findings report | 20 |
+| TMP-04 monthly evidence | 15 |
+| Selected temporal calculations | 6 |
+| Total | 93 |
+
+All 93 selected comparisons passed.
+
+Comparisons accounted for the displayed numerical precision of written financial amounts, percentages, and operational measures.
+
+The temporary audit script performed read-only validation and remained outside the project repository.
+
+### Saved-Notebook Evidence Review
+
+The uploaded analytical notebook and both business documentation artifacts were reviewed across eight analytical categories.
+
+| Evidence category | Review result |
+|---|---|
+| Logistics delay severity | PASS |
+| Sales concentration | PASS |
+| Profitability decomposition | PASS |
+| Discount and dimensional performance | PASS |
+| Temporal analysis | PASS |
+| Commercial outlier analysis | PASS |
+| Logistics unusual-value analysis | PASS |
+| Descriptive correlations | PASS |
+
+The Dell Laptop product identifier (1351), item population of 442 records, 100% IQR flag rate, and positive aggregate recorded profit were confirmed against saved Phase 6.8C notebook outputs.
+
+No numerical discrepancies requiring correction were identified in the reviewed evidence.
+
+The evidence review also confirmed the preservation of analytical grain, denominator definitions, financial amount semantics, comparable reporting periods, outlier limitations, and descriptive correlation interpretation.
+
+### Validation Summary
+
+| Validation measure | Observed result |
+|---|---|
+| Unique business insights | 28 |
+| Required insight components | 224/224 PASS |
+| High-priority insights | 18 |
+| Medium-priority insights | 10 |
+| Insight register evidence paths | 31 |
+| Findings report evidence paths | 27 |
+| Missing referenced files | 0 |
+| Findings report main sections | 9 |
+| Business insight cross-references | 28/28 PASS |
+| Selected automated numerical comparisons | 93/93 PASS |
+| Saved-notebook evidence review categories | 8/8 PASS |
+| Analytical limitations review | PASS |
+| Existing SQL–Python KPI reconciliation | 4,853/4,853 PASS |
+| Existing analytical figures | 34 |
+| Existing notebook cells | 71 |
+| Existing notebook code cells | 38 |
+| Saved notebook error outputs | 0 |
+| Existing analytical artifact integrity | PASS |
+
+The analytical checkpoint used for the business evidence review is Git commit `34b6187`.
+
+### Validation Scope and Limitations
+
+The automated numerical evidence audit covers selected written claims. The saved-notebook evidence review supplements the automated audit through direct inspection of existing analytical outputs.
+
+Neither activity constitutes an independent re-execution of the complete analytical pipeline or a comprehensive automated verification of every written sentence.
+
+The findings remain descriptive and do not establish causation, statistical significance, future performance, or estimated intervention effectiveness.
+
+No new SQL queries, analytical notebook cells, figures, dependencies, statistical models, or predictive models were introduced during this milestone.
