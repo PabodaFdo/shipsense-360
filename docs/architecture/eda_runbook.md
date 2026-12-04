@@ -2345,3 +2345,77 @@ Neither activity constitutes an independent re-execution of the complete analyti
 The findings remain descriptive and do not establish causation, statistical significance, future performance, or estimated intervention effectiveness.
 
 No new SQL queries, analytical notebook cells, figures, dependencies, statistical models, or predictive models were introduced during this milestone.
+
+
+## Phase 6.10 — Final EDA Validation and Documentation
+
+### Objective
+
+Verify the reproducibility, numerical consistency, analytical artifact integrity, and selected privacy requirements of the completed EDA implementation.
+
+### Environment and Offline Tests
+
+The existing project virtual environment used Python 3.13.13. Dependency validation reported no broken requirements.
+
+| Dependency | Validated version |
+|---|---|
+| pandas | 3.1.1 |
+| NumPy | 2.5.4 |
+| Matplotlib | 3.11.2 |
+| psycopg | 3.3.9 |
+| python-dotenv | 1.2.4 |
+| ipykernel | 7.4.0 |
+| pytest | 9.2.0 |
+
+Database integration, recovery, and incremental-load test flags remained disabled. The targeted offline tests were executed with:
+
+```cmd
+python -m pytest tests/test_eda_extraction.py tests/test_eda_kpis.py -v
+```
+
+All 39 tests passed in 2.58 seconds (13 extraction and 26 KPI tests).
+
+### Fresh-Kernel Reproducibility
+
+The EDA notebook was executed from a restarted kernel using the existing project environment and populated PostgreSQL warehouse. All 38 code cells executed sequentially with execution counts 1–38 and zero saved errors. The notebook contained 71 cells (33 Markdown, 38 code). All 71 source cells matched the committed baseline `fb51bc8` without source changes.
+
+### Final KPI and Analytical Artifact Validation
+
+| Validation | Actual result |
+|---|---|
+| Offline EDA tests | 39/39 PASS |
+| Fresh-kernel execution | 38/38 PASS |
+| Reconciliation report dimensions | 4,853 rows × 10 columns |
+| SQL–Python KPI reconciliation | 4,853/4,853 PASS |
+| Duplicate comparison keys | 0 |
+| Missing or additional comparison keys | 0 |
+| Numeric comparisons | 4,814 |
+| NULL parity comparisons | 39/39 PASS |
+| Numerical tolerance violations | 0 |
+| Maximum commercial financial difference | 0.00002358 |
+| Analytical figure readability | 34/34 PASS |
+| Selected written numerical comparisons | 93/93 PASS |
+
+The regenerated reconciliation report contained 474 changed rows: 474 SQL values and 466 absolute differences changed within the commercial domain. Python values, comparison keys, tolerance definitions, and validation statuses were unchanged. The maximum financial difference was 23.58% of the absolute financial tolerance of 0.0001 source amount units. These small differences are consistent with floating-point aggregation behavior; the precise aggregation order was not independently measured. Git reported no figure content changes.
+
+### Privacy Screening and Remediation
+
+The initial screening examined 143 tracked files, including 109 text files and three notebooks. No prohibited tracked paths, exact current local password matches, or unreadable files were identified.
+
+Targeted remediation removed individual transaction-example display statements and 20 saved output objects from profiling notebook cells 26, 40, 43, and 46. Local paths were redacted in profiling notebook cells 3, 4, 74, and 77 and warehouse design notebook cell 2. Profiling Markdown cells 27, 41, and 47 were sanitized. The remaining 11 notebook output candidates were classified as schema metadata or aggregate summaries based on source expressions and structural diagnostics. The credential candidate in `tests/test_etl_config.py` was reviewed in a mocked database connection context and did not match the current local password. The 34 embedded EDA images matched the previously reviewed image fingerprint.
+
+Final screening found no prohibited tracked paths, exact current local password matches, unreadable files, EDA sensitive text-pattern matches, or local path candidates in the screened notebook text. The modified historical profiling code passed syntax validation but was not re-executed. Local paths may reappear if historical notebooks are rerun; outputs must be reviewed before publication.
+
+### Historical Exposure and Publication Restriction
+
+The historical Git path assessment identified 151 unique paths and no prohibited path candidates under the applied rules. However, the earlier committed profiling notebook retains 20 targeted output objects and individual-order financial documentation. Current-file sanitization does not remove earlier commits. No Git history rewrite or force push was performed.
+
+Public repository clearance remains pending historical exposure remediation. Keep development private until appropriate remediation and publication safety verification are complete. Screening is not exhaustive historical secret detection or comprehensive privacy certification.
+
+### Validation Scope and Phase 7 Handoff
+
+Temporary local audit scripts supplemented the committed tests and analytical implementation; they are not committed reproducibility tools. Figure decoding does not independently validate every plotted value. Selected numerical audits and structural privacy screening do not establish exhaustive verification of every written claim or sensitive value. The guarded read-only transaction does not replace a dedicated least-privilege database account.
+
+No statistical modelling, forecasting, predictive analysis, warehouse rebuilding, or database loading was introduced in this milestone. The next development phase reuses the validated analytical layer for Power BI semantic modelling, DAX measures, four reporting pages, and SQL–DAX reconciliation.
+
+See `docs/architecture/phase6_completion.md` for the exit gate and outstanding release restrictions.

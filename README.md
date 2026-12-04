@@ -4,12 +4,16 @@
 
 An industry-oriented data engineering, analytics and business intelligence portfolio project that transforms historical supply chain records into validated descriptive and diagnostic business insights.
 
-![Status](https://img.shields.io/badge/Development-Phase%205%20SQL%20verified-success)
+![Status](https://img.shields.io/badge/Development-Phase%206%20EDA%20verified-success)
 ![Python](https://img.shields.io/badge/Python-3.13.13-3776AB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18.4-336791)
 ![Tests](https://img.shields.io/badge/Pre--deployment%20tests-116%20passed-success)
+![EDA tests](https://img.shields.io/badge/EDA%20tests-39%2F39%20passed-success)
+![KPI reconciliation](https://img.shields.io/badge/SQL--Python%20checks-4853%2F4853%20passed-success)
 
-> **Project status (2 December 2026):** Phases 0–4 are verified and committed. Phase 5 SQL marts, business queries, performance experiments and integrated validation are technically verified. The Phase 5 completion report records the final documentation and repository exit-gate checklist. Next: Phase 6 Python EDA, then Power BI/DAX. This is an individual portfolio project, not a production deployment.
+> **Project status:** Phases 0–4 are verified and committed. Phase 5 SQL analytics and data marts are technically complete and committed. Phase 6 Python EDA technical validation and documentation are complete. Phase 7 Power BI and DAX follows the final local Git checkpoint. Public portfolio release remains restricted pending historical privacy remediation. This is an individual portfolio project, not a production deployment.
+>
+> **Publication restriction:** Current-file privacy screening and targeted remediation have been completed within the documented review scope. Historical Git commits retain individual-order information. Keep the development repository private until appropriate historical exposure remediation and further publication safety verification are complete.
 
 ## Table of Contents
 
@@ -22,6 +26,7 @@ An industry-oriented data engineering, analytics and business intelligence portf
 - [ETL Pipeline](#etl-pipeline)
 - [Verified Results](#verified-results)
 - [SQL Analytics and Data Marts](#sql-analytics-and-data-marts)
+- [Exploratory Data Analysis](#exploratory-data-analysis)
 - [Data Quality and Analytical Rules](#data-quality-and-analytical-rules)
 - [Repository Structure](#repository-structure)
 - [Getting Started](#getting-started)
@@ -82,7 +87,7 @@ The original dataset is at **order-item grain**: an order may contain several it
 | `data/processed/order_items_core.parquet` | Validated item dataset (180,519 × 16) |
 | `data/processed/item_outlier_flags.parquet` | Item-level outlier assessment |
 
-The two core datasets have no missing values in the verified snapshot. The 25,789 items with at least one IQR outlier flag are retained; statistical outliers are not automatically treated as data errors.
+The two core datasets have no missing values in the verified snapshot. The Phase 2 six-feature commercial IQR assessment flags 25,789 unique item records; all are retained. Phase 6 extends screening to eight commercial features and flags 30,034 unique item records, also retaining the complete population. These counts describe overlapping screening populations, not additional records or confirmed data errors.
 
 Raw and processed datasets are intentionally excluded from Git. Obtain the dataset from its original provider and comply with its terms. A source fingerprint is used to identify the verified snapshot:
 
@@ -92,7 +97,7 @@ SHA-256: fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6
 
 ## Technology Stack
 
-| Layer | Implemented through Phase 5 SQL validation |
+| Layer | Implemented through Phase 6 technical validation |
 |---|---|
 | Programming | Python 3.13.13 |
 | Development | VS Code, Jupyter Notebook |
@@ -101,11 +106,11 @@ SHA-256: fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6
 | Database and SQL | PostgreSQL 18.4, PostgreSQL SQL |
 | Database connectivity | psycopg 3 |
 | Configuration | python-dotenv, environment variables |
-| Visualization foundation | Matplotlib |
+| Descriptive analysis and visualization | pandas, NumPy, Matplotlib |
 | Testing | pytest |
 | Version control and documentation | Git, GitHub, Markdown, Mermaid |
 
-Planned reporting technologies include Power BI and DAX; Python EDA will reuse the existing analytical stack and add visualization dependencies only when justified. These downstream deliverables are not yet implemented.
+Python EDA reuses the existing analytical stack. The validated Phase 6 environment uses pandas 3.1.1, NumPy 2.5.4, Matplotlib 3.11.2, psycopg 3.3.9, python-dotenv 1.2.4, ipykernel 7.4.0 and pytest 9.2.0. Power BI and DAX are planned for Phase 7 and are not yet implemented.
 
 ## System Architecture
 
@@ -129,13 +134,15 @@ flowchart TD
     J --> M[Commercial mart: item grain]
     K --> Q[Validated business SQL and KPI reconciliation]
     M --> Q
-    K -. Planned .-> EDA[Python descriptive EDA]
-    M -. Planned .-> EDA
+    K --> EDA[Python descriptive EDA]
+    M --> EDA
+    Q --> EDA
+    EDA --> V[Validated figures and business insights]
     J -. Planned .-> L[Power BI semantic model and DAX]
-    EDA -. Planned .-> L
+    V -. Planned .-> L
 ```
 
-Solid arrows represent implemented and technically validated Phase 0–5 processing; dotted arrows indicate planned downstream capabilities. Batch audit, transaction control and validation support the implemented loading stages.
+Solid arrows represent implemented and technically validated Phase 0–6 processing; dotted arrows indicate planned downstream capabilities. Batch audit, transaction control and validation support the implemented loading stages.
 
 ## Data Warehouse
 
@@ -297,6 +304,73 @@ The business portfolio covers 13 questions across 16 result sets (426 rows, excl
 
 See the [Phase 5 completion evidence](docs/architecture/phase5_completion.md), [SQL analytics runbook](docs/architecture/sql_analytics_runbook.md), [business analysis](reports/sql_analytics/business_sql_analysis.md), [performance analysis](reports/sql_analytics/sql_performance_analysis.md) and [integrated validation](reports/sql_analytics/mart_integration_validation.md).
 
+## Exploratory Data Analysis
+
+Phase 6 extends the validated PostgreSQL analytical marts using Python, pandas, NumPy and Matplotlib. The extraction workflow uses explicit column projections, controlled batched fetching and a guarded read-only, repeatable-read PostgreSQL transaction. Logistics analysis preserves order grain; commercial analysis preserves order-item grain. SQL–Python reconciliation precedes downstream descriptive analysis.
+
+### Analytical coverage
+
+| Component | Validated result |
+|---|---:|
+| Total orders | 65,752 |
+| Eligible fulfillment orders | 62,897 |
+| Order-item records | 180,519 |
+| Recorded units | 384,079 |
+| Observed order months | 37 |
+| Observed shipping months | 38 |
+| SQL–Python KPI comparisons | 4,853 |
+| Analytical figures | 34 |
+| Documented business insights | 28 |
+
+The workflow covers descriptive distributions, shipping-mode and regional fulfillment, commercial portfolio performance, discount bands, negative-profit contributions, temporal changes, order composition, arithmetic sales decomposition, IQR screening and Pearson/Spearman descriptive correlations. No source observations were removed during EDA.
+
+### Selected business findings
+
+- **Fulfillment reliability:** 57.3127% of eligible orders exceeded their scheduled shipping duration. First Class exhibits a 100% late fulfillment rate; Second Class contributes all 4,908 severe late orders; Standard Class contributes the most late orders (14,995). Severe late orders exceed scheduled duration by at least three calendar days.
+- **Profitability:** 33,784 item records have negative recorded profit. Negative-profit observations offset 49.4691% of total positive recorded profit. The overall recorded profit-to-net ratio is 12.0011%.
+- **Portfolio concentration:** Eight of 118 product groups contribute 84.7233% of recorded sales. Three product groups have negative aggregate recorded profit, but together contain only 36 item records.
+- **Temporal performance:** Between September 2017 and January 2018, recorded sales decreased by 71.0039% while order counts increased by 23.2153%. All 6,302 observed orders from November 2017 through January 2018 contain one item record and one recorded unit. The cause of this composition transition is not established.
+- **Unusual-value analysis:** Screening eight commercial features flags 30,034 unique item records. Lower-profit-tail observations represent 7.6042% of commercial item records and contribute 84.5644% of absolute negative profit. This concentration is partly related to profit-based flag selection and is not an estimate of recoverable profit.
+- **Operational monitoring:** First Class has no IQR-flagged eligible orders despite its 100% late fulfillment rate. Statistical unusual-value screening cannot replace business-defined operational indicators.
+- **Descriptive associations:** Recorded net amount and recorded item profit exhibit Pearson correlation 0.1335 and Spearman correlation 0.4413. The difference supports monitoring transaction value and profitability separately; it does not establish causation or predictive performance.
+
+The 28 business insights comprise six logistics, eight commercial, six temporal, four outlier and four correlation insights. The 18 high-priority and 10 medium-priority investigation recommendations are qualitative, not validated risk scores or estimates of intervention effectiveness.
+
+### Reproducibility and validation
+
+| Validation | Actual result |
+|---|---|
+| Targeted offline EDA tests | 39/39 PASS |
+| Fresh-kernel code execution | 38/38 PASS |
+| Saved notebook errors | 0 |
+| Notebook source integrity | 71 cells compared; zero source changes during EDA rerun |
+| SQL–Python KPI reconciliation | 4,853/4,853 PASS |
+| Monthly comparisons (included above) | 925/925 PASS |
+| Numeric comparisons | 4,814 PASS |
+| NULL parity comparisons | 39/39 PASS |
+| Numerical tolerance violations | 0 |
+| Maximum commercial reconciliation difference | 0.00002358 |
+| Analytical figures | 34/34 readable |
+| Selected written numerical comparisons | 93/93 PASS |
+| Insight component coverage | 224/224 PASS |
+| Insight cross-reference coverage | 28/28 PASS |
+
+The final artifact audit compared the regenerated EDA outputs against committed baseline `fb51bc8`. All 474 changed reconciliation rows were restricted to permitted commercial SQL-value and absolute-difference fields; Python values, comparison keys, tolerances and statuses remained stable. The maximum commercial financial difference was 23.58% of the absolute tolerance of `0.0001`. These differences are consistent with floating-point aggregation behavior; the exact aggregation order was not independently measured.
+
+The 34 figures were readable and no figure content changes were reported by Git. The reviewed embedded images matched the recorded image identity fingerprint. Selected evidence checks and image decoding are not exhaustive independent verification of every written or plotted value.
+
+### EDA deliverables
+
+- [Exploratory data analysis notebook](notebooks/eda.ipynb)
+- [EDA runbook](docs/architecture/eda_runbook.md)
+- [SQL–Python KPI reconciliation](reports/eda/kpi_reconciliation.csv)
+- [Analytical figures](reports/eda/figures/)
+- [Business insight register](reports/eda/insight_log.md)
+- [Consolidated EDA findings](reports/eda/eda_findings.md)
+- [Phase 6 completion evidence](docs/architecture/phase6_completion.md)
+
+The EDA notebook and validated business findings provide the reference foundation for Phase 7 Power BI semantic modelling, DAX measure implementation and dashboard validation. All analyses remain descriptive. Statistical inference, regression, forecasting and machine learning are outside the required ShipSense 360 V3.0 scope.
+
 ## Data Quality and Analytical Rules
 
 The central core validation gate recorded **54 PASS, 3 WARN, 3 INFO and 0 FAIL**. The broader core validation report contains 60 PASS, 3 WARN, 4 INFO and 0 FAIL, including additional reference checks.
@@ -307,7 +381,7 @@ The central core validation gate recorded **54 PASS, 3 WARN, 3 INFO and 0 FAIL**
 | Net differs from sales − discount | 1,224 items | Preserve source values |
 | Profit differs from net × reported ratio | 65,390 items | Preserve source values |
 | Negative item profit | 33,784 items | Retain |
-| At least one IQR outlier flag | 25,789 items | Retain and investigate |
+| At least one Phase 2 IQR flag (six features) | 25,789 items | Retain and investigate |
 | Calendar-day vs elapsed-day difference | 3,571 orders | Use validated calendar-day definition |
 
 Commercial checks use a `0.01` absolute screening tolerance; findings may overlap and do not establish confirmed source errors. Required missing values, invalid types, non-finite financial values, duplicate item IDs and inconsistent order attributes fail validation rather than being silently corrected.
@@ -334,7 +408,7 @@ Commercial checks use a `0.01` absolute screening tolerance; findings may overla
 
 ## Repository Structure
 
-Selected implemented files and directories through Phase 5:
+Selected implemented files and directories through Phase 6:
 
 ```text
 shipsense-360/
@@ -350,7 +424,8 @@ shipsense-360/
 │   └── processed/                   # Local only
 ├── notebooks/
 │   ├── data_profiling.ipynb
-│   └── warehouse_design.ipynb
+│   ├── warehouse_design.ipynb
+│   └── eda.ipynb
 ├── src/
 │   ├── ingestion/
 │   │   ├── checksum.py
@@ -367,6 +442,9 @@ shipsense-360/
 │   │   ├── core_validation.py
 │   │   ├── reconciliation.py
 │   │   └── committed_load.py
+│   ├── eda/
+│   │   ├── extraction.py
+│   │   └── kpi_validation.py
 │   └── warehouse/
 │       ├── connection.py
 │       ├── dimension_loader.py
@@ -389,7 +467,9 @@ shipsense-360/
 │   │   ├── logistics_mart_architecture.md
 │   │   ├── commercial_mart_architecture.md
 │   │   ├── sql_analytics_runbook.md
-│   │   └── phase5_completion.md
+│   │   ├── phase5_completion.md
+│   │   ├── eda_runbook.md
+│   │   └── phase6_completion.md
 │   ├── data_dictionary/
 │   │   └── business_kpi_dictionary.md
 │   └── etl/
@@ -402,15 +482,22 @@ shipsense-360/
 │   │   ├── warehouse_reconciliation.csv
 │   │   ├── warehouse_reconciliation_dry_run.csv
 │   │   └── incremental_load_simulation.csv
-│   └── sql_analytics/
-│       ├── kpi_reference_baseline.csv
-│       ├── kpi_contract_validation.md
-│       ├── logistics_mart_validation.md
-│       ├── commercial_mart_validation.md
-│       ├── business_sql_analysis.md
-│       ├── sql_performance_analysis.md
-│       └── mart_integration_validation.md
+│   ├── sql_analytics/
+│   │   ├── kpi_reference_baseline.csv
+│   │   ├── kpi_contract_validation.md
+│   │   ├── logistics_mart_validation.md
+│   │   ├── commercial_mart_validation.md
+│   │   ├── business_sql_analysis.md
+│   │   ├── sql_performance_analysis.md
+│   │   └── mart_integration_validation.md
+│   └── eda/
+│       ├── figures/                  # 34 analytical PNG figures
+│       ├── kpi_reconciliation.csv
+│       ├── insight_log.md
+│       └── eda_findings.md
 └── tests/
+    ├── test_eda_extraction.py
+    └── test_eda_kpis.py
 ```
 
 ## Getting Started
@@ -435,7 +522,7 @@ if not exist data\raw mkdir data\raw
 if not exist data\processed mkdir data\processed
 ```
 
-Download the original CSV and its variable-description file using the dataset links above, then place them in `data/raw/`. Run `notebooks/data_profiling.ipynb` in the project environment to reproduce the Phase 2 core and outlier-reference Parquet files. Review the notebook's inputs, outputs and validation results before using the ETL pipeline. The initial loader requires these local reference files and the validated source snapshot.
+Download the original CSV and its variable-description file using the dataset links above, then place them in `data/raw/`. Run `notebooks/data_profiling.ipynb` in the project environment to reproduce the Phase 2 core and outlier-reference Parquet files. Review the notebook's inputs, outputs and validation results before using the ETL pipeline. The historical profiling notebook has undergone targeted publication sanitization but has not been re-executed following those changes. Re-execution may regenerate local path outputs; review and sanitize saved outputs before publication. The initial loader requires these local reference files and the validated source snapshot.
 
 ### 3. Configure PostgreSQL
 
@@ -498,22 +585,30 @@ Expected replay result: `SKIPPED`, zero new audit or fact rows, stable surrogate
 
 Follow the [SQL analytics runbook](docs/architecture/sql_analytics_runbook.md) for the dependency-ordered view deployment and acceptance commands. Existing validated marts do not need redeployment. The integrated validation is read-only and specific to the original verified snapshot; do not reset or reload the warehouse to execute it.
 
+### 8. Reproduce the Python EDA (existing validated warehouse)
+
+Follow the [EDA runbook](docs/architecture/eda_runbook.md). Activate the existing virtual environment, confirm dependency integrity and leave the database integration, recovery and incremental test flags disabled. Select the project Python kernel in `notebooks/eda.ipynb`, restart it, then execute all cells in order and save the notebook.
+
+The notebook reads the existing validated marts through guarded read-only transactions. Do not recreate the database, rerun the ETL or redeploy validated marts merely to reproduce EDA. The execution regenerates analytical figures and the KPI reconciliation report.
+
+For the verified snapshot, expect 71 notebook cells (38 code and 33 Markdown), a clean execution sequence of 1–38, zero saved errors, 4,853 successful reconciliation comparisons and 34 analytical PNG figures. See the runbook and completion report for validation details and privacy restrictions. Do not manually edit execution counts or assume byte-identical floating-point results across runs.
+
 ## Testing and Monitoring
 
 ### Automated testing
 
 The complete pre-deployment regression suite passed all 116 tests, including configuration, extraction, audit transitions, staging, transformation, data quality, dimensions, facts, orchestration, reconciliation, recovery and historical incremental loading.
 
-For routine testing after warehouse population, keep database-dependent opt-in tests disabled:
+The final Phase 6 targeted offline suite passed 39 tests (13 extraction and 26 KPI tests) in 2.58 seconds. These results are separate from the historical 116-test pre-deployment baseline. For routine EDA testing against an environment with a populated warehouse, keep database-dependent opt-in tests disabled and run only the targeted modules:
 
 ```cmd
 set "SHIPSENSE_RUN_DB_TESTS="
 set "SHIPSENSE_RUN_RECOVERY_TESTS="
 set "SHIPSENSE_RUN_INCREMENTAL_TESTS="
-python -m pytest tests -v
+python -m pytest tests/test_eda_extraction.py tests/test_eda_kpis.py -v
 ```
 
-Some tests are intentionally skipped by default. Do **not** enable these three flags against the populated warehouse: several tests require an empty database, and the temporary clone fixture assumes an empty source database. A separate clean test environment with safe configuration and fixture adaptation is required before another full integration run.
+Do not run the unrestricted full integration suite against the populated warehouse. Some tests are intentionally skipped by default. Do **not** enable these three flags against the populated warehouse: several tests require an empty database, and the temporary clone fixture assumes an empty source database. A separate clean test environment with safe configuration and fixture adaptation is required before another full integration run.
 
 ### Standalone SQL acceptance checks
 
@@ -574,6 +669,13 @@ Execution logs are stored locally in `data/processed/etl_logs/`. Aggregate recon
 | [SQL performance analysis](reports/sql_analytics/sql_performance_analysis.md) | Benchmark evidence and tuning decisions |
 | [Mart integration validation](reports/sql_analytics/mart_integration_validation.md) | Filter and relationship acceptance |
 | [Phase 5 completion evidence](docs/architecture/phase5_completion.md) | Exit-gate evidence and EDA handoff |
+| [EDA notebook](notebooks/eda.ipynb) | Reconciled descriptive analysis and visualizations |
+| [EDA runbook](docs/architecture/eda_runbook.md) | Analytical methodology, reproducibility and validation |
+| [SQL–Python KPI reconciliation](reports/eda/kpi_reconciliation.csv) | 4,853 comparison results |
+| [EDA figures](reports/eda/figures/) | 34 analytical visualizations |
+| [Business insight register](reports/eda/insight_log.md) | 28 documented insights and limitations |
+| [Consolidated EDA findings](reports/eda/eda_findings.md) | Business findings and investigation priorities |
+| [Phase 6 completion evidence](docs/architecture/phase6_completion.md) | Technical exit gate, release restriction and Phase 7 handoff |
 
 ## Development Roadmap
 
@@ -584,11 +686,11 @@ Execution logs are stored locally in `data/processed/etl_logs/`. Aggregate recon
 | 2 | Dataset profiling | Completed |
 | 3 | Warehouse architecture and dimensional modelling | Completed |
 | 4 | ETL development and warehouse population | Verified and committed |
-| 5 | SQL analytics and data marts | SQL technically verified; see completion evidence |
-| 6 | Python exploratory data analysis | Next, after Phase 5 exit gate |
-| 7 | Power BI and DAX | Planned |
+| 5 | SQL analytics and data marts | Technically verified and committed; see completion evidence |
+| 6 | Python exploratory data analysis | Technical validation and documentation complete; public release restricted |
+| 7 | Power BI and DAX | Next development phase |
 | 8 | Testing and validation | Planned |
-| 9 | Documentation and portfolio release | Planned |
+| 9 | Documentation and portfolio release | Planned; historical privacy remediation required before public release |
 
 Statistical modelling, machine learning, forecasting and separate application deployment are outside the required V3.0 scope.
 
@@ -597,10 +699,14 @@ Statistical modelling, machine learning, forecasting and separate application de
 - The historical source is not a live supply chain system; simulated incremental loads do not implement live CDC, streaming, deletes or late-arriving updates.
 - Shipment dates and source fulfillment labels do not establish confirmed final customer delivery. Geography, source currency and accounting interpretation remain unverified.
 - Financial warnings and outlier flags are retained and documented rather than silently corrected.
-- Descriptive comparisons do not establish causes or predict outcomes. The late-2017 composition shift and First Class outcome pattern require further investigation. 2018 is a partial annual period; calendar coverage does not establish complete source observations. Python/SQL and DAX/SQL parity are pending.
+- Descriptive comparisons do not establish causes or predict outcomes. The late-2017 composition shift and First Class outcome pattern require further investigation. 2018 is a partial annual period; calendar coverage does not establish complete source observations. SQL–Python KPI parity has been validated; DAX–SQL parity remains pending for Phase 7.
 - Monitoring currently consists of local audit records, console/file logs and reconciliation reports; scheduling, automated alerting, production access controls and disaster recovery are not implemented or fully tested.
 - Local query benchmarks cover six representative queries and three executions per condition, not concurrent production workloads, cold-cache guarantees, end-to-end dashboard latency or peak process memory.
 - Raw data, local Parquet files, credentials, virtual environments, temporary partitions and execution logs must remain outside Git. Repository synchronization does not back up PostgreSQL or ignored datasets.
+- Current notebook privacy remediation removed transaction-example displays and 20 saved output objects, redacted five local path output cells, and sanitized three Markdown cells. Remaining field-name matches were classified through structural review as metadata or aggregate summaries; the credential candidate was reviewed as a mocked test fixture. The screening found no prohibited current tracked paths or exact current local password matches under the applied rules.
+- Historical commits retain individual-order information. Current-file sanitization does not remove earlier commits or previously distributed copies. Public release remains restricted pending appropriate historical remediation and further verification. The review is not exhaustive historical secret detection or comprehensive privacy certification.
+- The sanitized historical profiling notebook has not been re-executed; local paths may reappear when historical notebooks are run. Temporary final audit scripts were not retained as repository deliverables.
+- EDA read-only, repeatable-read transaction controls do not replace a dedicated least-privilege database account or production-grade access controls.
 
 ## Acknowledgements
 

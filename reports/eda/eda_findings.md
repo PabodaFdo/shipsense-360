@@ -472,7 +472,11 @@ The selected numerical evidence audit passed all 93 comparisons against the reco
 
 The saved-notebook evidence review covered eight analytical categories and confirmed the selected numerical findings, product identifiers, business interpretations, and analytical limitations. No discrepancies requiring numerical correction were identified.
 
-Fresh-kernel reproducibility and comprehensive publication privacy review remain pending for Phase 6.10.
+Fresh-kernel execution completed successfully across all 38 code cells with zero saved execution errors. All 4,853 SQL–Python KPI comparisons and 93 selected written numerical evidence comparisons continued to pass.
+
+Current-file privacy screening and targeted notebook remediation were completed within the documented review scope. Historical Git commits retain individual-order information; public repository clearance remains pending appropriate historical exposure remediation.
+
+See `docs/architecture/phase6_completion.md` for final technical validation evidence, limitations, and the Phase 7 handoff.
 
 ### Conclusion
 
