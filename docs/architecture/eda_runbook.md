@@ -1972,3 +1972,231 @@ All changed records belong to the commercial domain. The observed differences ar
 - Partial-year observations must not be compared directly with complete annual periods.
 - Automated output and file-path screening does not constitute a comprehensive secret scan.
 - Fresh-kernel reproducibility and final publication privacy checks remain part of the final EDA validation.
+
+## Phase 6.8 — Outlier Analysis and Descriptive Correlations
+
+### Objective
+
+Identify unusual commercial and logistics observations, quantify their observed business contributions, examine numerical associations, and document analytical limitations without removing or modifying source records.
+
+### Implementation
+
+The analysis was implemented in `notebooks/eda.ipynb` using the previously validated analytical populations and KPI definitions.
+
+The implementation comprises:
+
+- **6.8A — Numerical Feature Selection and Baseline Validation:** Validated numerical feature availability, data types, missing-value semantics, finite values, analytical grain, and original KPI preservation.
+- **6.8B — Commercial IQR Outlier Analysis:** Calculated feature-specific IQR fences, lower-tail and upper-tail flags, unique flagged populations, and overlapping outlier classifications.
+- **6.8C — Outlier Concentration and Business Impact:** Quantified commercial contributions, profit-tail performance, and dimensional loss concentration.
+- **6.8D — Logistics Unusual-Value and Delay Severity Analysis:** Distinguished statistical unusual values from business-defined fulfillment outcomes and examined delay severity.
+- **6.8E — Pearson and Spearman Descriptive Correlations:** Calculated and independently reconciled correlation matrices for the commercial and logistics populations.
+- **6.8F — Correlation Interpretation and Analytical Limitations:** Documented selected numerical relationships, mathematical dependencies, business investigation priorities, and interpretation limitations.
+
+### Analytical Populations
+
+| Domain | Analytical grain | Observations | Numerical features |
+|---|---|---:|---:|
+| Commercial | Order item | 180,519 | 8 |
+| Logistics | Eligible order | 62,897 | 3 |
+
+The logistics source population contains 65,752 orders. The 2,855 non-eligible orders remain excluded from duration-based analysis according to the validated KPI contract.
+
+No source observations were removed or modified.
+
+### Commercial Outlier Methodology
+
+The IQR screening method uses the following definitions:
+
+- IQR = Q3 − Q1.
+- Lower fence = Q1 − 1.5 × IQR.
+- Upper fence = Q3 + 1.5 × IQR.
+- Values strictly below or above their respective fences are flagged.
+- Values equal to the fences are not classified as outliers.
+
+Full numerical precision was used for classification. Independent Boolean flags preserve the original analytical records.
+
+### Commercial Outlier Results
+
+| Numerical feature | Lower-tail flags | Upper-tail flags | Total flags | Flag rate |
+|---|---:|---:|---:|---:|
+| Recorded item profit | 13,727 | 5,215 | 18,942 | 10.4931% |
+| Reported profit ratio | 17,300 | 0 | 17,300 | 9.5835% |
+| Recorded discount amount | 0 | 7,537 | 7,537 | 4.1752% |
+| Recorded unit price | 0 | 2,048 | 2,048 | 1.1345% |
+| Recorded net amount | 0 | 1,943 | 1,943 | 1.0763% |
+| Recorded line sales | 0 | 488 | 488 | 0.2703% |
+| Quantity | 0 | 0 | 0 | 0.0000% |
+| Reported discount rate | 0 | 0 | 0 | 0.0000% |
+
+| Population measure | Observed result |
+|---|---:|
+| Total feature-level flags | 48,258 |
+| Unique flagged item records | 30,034 |
+| Records without flags | 150,485 |
+| Records with multiple flags | 15,654 |
+| Overall flagged record rate | 16.6376% |
+| Historical six-feature flagged records | 25,789 |
+| Additional rate-only flagged records | 4,245 |
+
+The six-feature outlier population reproduced the historical data profiling result.
+
+### Commercial Business Impact
+
+The flagged population represents 16.6376% of commercial item records, 25.2135% of recorded sales, and 90.7798% of absolute negative profit.
+
+| Measure | IQR flagged | Not IQR flagged |
+|---|---:|---:|
+| Negative-profit rate | 62.1396% | 10.0482% |
+| Average recorded profit per item | -66.2762 | 39.5883 |
+| Recorded profit-to-net ratio | -24.3690% | 23.9388% |
+
+The lower profit tail contains 13,727 item records, representing 7.6042% of all commercial item records and 40.6317% of negative-profit item records.
+
+| Loss concentration measure | Observed result |
+|---|---:|
+| Overall absolute negative profit | 3,883,547.3458 |
+| Lower-tail absolute negative profit | 3,284,098.0359 |
+| Lower-tail share of absolute negative profit | 84.5644% |
+
+All financial amounts are expressed in source amount units.
+
+### Dimensional Loss Concentration
+
+A total of 180 dimensional groups were validated across 118 products, 51 categories, and 11 departments.
+
+| Dimension | Selected groups ranked by lower-tail loss | Recorded sales share | Lower-tail loss share |
+|---|---:|---:|---:|
+| Product | 10 | 89.9757% | 90.7491% |
+| Category | 10 | 90.2271% | 90.9891% |
+| Department | 5 | 94.4556% | 95.2116% |
+
+The Fan Shop department represents 48.6155% of lower-tail losses and 46.5244% of recorded sales.
+
+Dimensional loss concentration must be interpreted alongside transaction volume, product characteristics, and overall profitability.
+
+### Logistics Unusual Values and Delay Severity
+
+No IQR flags were identified for actual or scheduled shipping durations individually.
+
+The shipping-days difference feature produced lower and upper fences of -1.5 and 2.5 calendar days, respectively.
+
+| Measure | Observed result |
+|---|---:|
+| Eligible orders | 62,897 |
+| Unique IQR-flagged orders | 12,518 |
+| Overall logistics IQR flag rate | 19.9024% |
+| Early-tail outliers | 7,610 |
+| Late-tail outliers | 4,908 |
+| Late orders within IQR fences | 31,140 |
+| Total positive delay days | 58,330 |
+| Severe positive delay days | 17,180 |
+| Severe share of late orders | 13.6152% |
+| Severe share of positive delay days | 29.4531% |
+
+All 4,908 severe late orders belong to Second Class.
+
+First Class has a 100% late fulfillment rate despite having no IQR outliers. Standard Class early-tail outliers represent early fulfillment rather than late fulfillment failures.
+
+These observations demonstrate that descriptive outlier screening cannot replace business-defined operational KPI monitoring.
+
+### Descriptive Correlation Analysis
+
+Pearson and Spearman correlations were calculated separately for commercial and logistics numerical features.
+
+Pearson coefficients were independently reconciled using NumPy. Spearman coefficients were reconciled using Pearson correlation on average-ranked values.
+
+| Validation measure | Observed result |
+|---|---:|
+| Correlation matrices | 4 |
+| Commercial unique feature pairs | 28 |
+| Logistics unique feature pairs | 3 |
+| Total unique feature pairs | 31 |
+| Unique pair coefficients reconciled | 62 |
+| Matrix cells independently reconciled | 146 |
+| Maximum coefficient difference | 2.176 × 10^-14 |
+| Absolute numerical tolerance | 1 × 10^-10 |
+
+### Selected Commercial Correlation Findings
+
+| Relationship | Pearson | Spearman |
+|---|---:|---:|
+| Recorded line sales and recorded net amount | 0.9897 | 0.9863 |
+| Recorded item profit and reported profit ratio | 0.8237 | 0.8080 |
+| Recorded discount amount and reported discount rate | 0.6600 | 0.7953 |
+| Quantity and recorded unit price | -0.4762 | -0.6151 |
+| Recorded net amount and recorded item profit | 0.1335 | 0.4413 |
+| Recorded line sales and recorded item profit | 0.1318 | 0.4363 |
+| Recorded item profit and reported discount rate | -0.0186 | -0.0537 |
+
+The largest commercial correlation method difference was observed between recorded net amount and recorded item profit, with an absolute difference of 0.3078.
+
+The cause of the difference between Pearson and Spearman coefficients is not established.
+
+### Logistics Correlation Findings
+
+| Relationship | Pearson | Spearman |
+|---|---:|---:|
+| Actual and scheduled shipping days | 0.5138 | 0.4967 |
+| Actual shipping days and duration difference | 0.6145 | 0.6060 |
+| Scheduled shipping days and duration difference | -0.3611 | -0.3540 |
+
+Relationships involving the duration difference require caution because the difference is calculated directly from actual and scheduled shipping durations.
+
+### Correlation Interpretation
+
+Thirteen selected feature-pair relationships were documented and reconciled against the validated correlation matrices.
+
+| Classification | Relationships |
+|---|---:|
+| Related commercial measures | 5 |
+| Observed associations | 5 |
+| Mathematical dependencies | 3 |
+| Total | 13 |
+
+The interpretation includes business relevance, limitations, and appropriate follow-up investigations. Ten analytical limitations were documented.
+
+### Generated Figures
+
+| Figure | Filename |
+|---|---|
+| 30 | `30_commercial_iqr_outliers.png` |
+| 31 | `31_commercial_outlier_business_impact.png` |
+| 32 | `32_logistics_iqr_and_delay_severity.png` |
+| 33 | `33_commercial_pearson_spearman_correlations.png` |
+| 34 | `34_logistics_pearson_spearman_correlations.png` |
+
+All figures are stored in `reports/eda/figures/`.
+
+### Validation Evidence
+
+| Validation | Observed result |
+|---|---|
+| Notebook cells | 71 |
+| Code cells | 38 |
+| Markdown cells | 33 |
+| Last saved execution count | 73 |
+| Notebook error outputs | 0 |
+| Phase 6.8 completion markers | 6/6 PASS |
+| Figure inventory and readability | 34/34 PASS |
+| SQL–Python KPI reconciliation | 4,853/4,853 PASS |
+| Original commercial KPIs | Preserved |
+| Original logistics KPIs | Preserved |
+| Source observations removed | 0 |
+| Source observations modified | 0 |
+| Hypothesis tests performed | 0 |
+| Predictive models trained | 0 |
+
+The existing KPI reconciliation report was unchanged during the Phase 6.8 implementation.
+
+### Analytical Limitations
+
+- IQR flags represent unusual observations rather than confirmed data quality errors.
+- Global IQR fences do not account for product-specific price distributions or shipping-mode-specific expectations.
+- Profit-based features contribute directly to the outlier selection rule. Consequently, observed loss concentration is partly related to the classification methodology and does not establish independent predictive risk.
+- Statistical unusual-value classifications cannot replace business-defined fulfillment criteria.
+- Correlation does not establish causation, statistical independence, statistical significance, or predictive performance.
+- Related commercial measures and mathematically derived variables may exhibit strong associations.
+- Repeated values, extreme observations, product composition, and reporting-period differences may influence correlation coefficients.
+- Recorded commercial amounts include cancelled-order items and are expressed in source units.
+- Historical calendar coverage does not establish complete source capture.
+- Fresh-kernel reproducibility and comprehensive publication privacy review remain part of Phase 6.10.
