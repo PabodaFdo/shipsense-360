@@ -5,3 +5,10 @@ __pycache__/
 .pytest_cache/
 data/raw/
 data/processed/
+
+# Power BI local data and settings
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Power BI binary reports with potentially embedded data
+*.pbix
